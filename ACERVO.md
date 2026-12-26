@@ -45,3 +45,5 @@ A licença é a identificação declarada pelo fornecedor. Restringir o uso à c
 | [vue](https://www.npmjs.com/package/vue/v/3.5.48) | 3.5.48 | MIT | `sha512-gKZNTRN5XnjUZsCxzP8FmJPh2CjeyQhigwnmCFugna0DrXhPFm6MQJvq2VBaE5sFcargITTOkpExdhUXzn6SOQ==` |
 
 Cada nova revisão de G7 DEVE preservar a base anterior e registrar mudança, evidência e consequência por capacidade. Rever em lançamento, alteração de contrato, novo problema reproduzível ou mudança de licença. Interromper um ciclo sem nova evidência após comparar as alternativas pertinentes e registrar o impedimento. Não repetir busca, download, ensaio ou geração sem hipótese ou insumo novo. Definir limite de tempo, rede e memória antes de campanhas de medição.
+
+A [reconciliação do catálogo com os pacotes](INVENTARIO.md) registra os nomes encontrados por padrão, as famílias Pro e a cobertura pendente.
