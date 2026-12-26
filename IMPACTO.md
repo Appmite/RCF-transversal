@@ -43,3 +43,23 @@ Todos recebem G1. G2–G7 incidem sobre a superfície produzida ou distribuída.
 - Os termos AppmiteUI e ORQEN identificam marca e proposta de evolução, respectivamente. Os repositórios ativos pertencem a Appmite. Nenhuma troca automática de domínio, nome de pacote, rota pública ou identidade de release decorre da cisão.
 
 Para repetir a revisão, registrar origem e destino por commit, deltas de G1–G8 e de cada RCF, consumidores atingidos ou excluídos com razão, provas, riscos, alternativa de retorno e estado. Não promover um conjunto incompleto.
+
+## Revisões examinadas e evidências
+
+| Titular | Revisão do ciclo | Verificação |
+|---|---|---|
+| RCF-transversal | [0e732be](https://github.com/Appmite/RCF-transversal/commit/0e732be) | O anexo conserva o texto desde o antigo §15 até o fim da nota 1, comparado após normalização de fim de linha. |
+| Appmite | [7474be8](https://github.com/Appmite/Appmite/commit/7474be8), [0cd348e](https://github.com/Appmite/Appmite/commit/0cd348e), [fc1f259](https://github.com/Appmite/Appmite/commit/fc1f259) | União dos históricos, especialização e [estudo com seis composições](https://github.com/Appmite/Appmite/blob/fc1f259/docs/estudo-composicao.md). TODO preservado e 37 FTs de origem mantidas, inclusive as quatro já concluídas. |
+| componentes | [50450b8](https://github.com/Appmite/componentes/commit/50450b8), [df43861](https://github.com/Appmite/componentes/commit/df43861) | [Identidade dos blobs e custo CSS](https://github.com/Appmite/componentes/blob/df43861/ESTUDO.md). MenuX minificado idêntico. A resolução Sass de ButtonX falha nas duas árvores. |
+| boothtml | [e1c9c3b](https://github.com/Appmite/boothtml/commit/e1c9c3b) | [Ensaio com transferências simuladas](https://github.com/Appmite/boothtml/blob/e1c9c3b/ESTUDO.md). Paralelismo e falhas impedem afirmar prontidão. O commit exclui o trabalho local anterior. |
+| site | [6c0a6d6](https://github.com/Appmite/site/commit/6c0a6d6) | Escopo institucional e rotas de entrada. Publicação pendente. |
+| docs_site | [2ad16b9](https://github.com/Appmite/docs_site/commit/2ad16b9) | Regras de rastreabilidade por versão e compatibilidade nos exemplos. Portal pendente. |
+| cdn | [caa9313](https://github.com/Appmite/cdn/commit/caa9313) | Fronteira da distribuição estática. Artefatos e hospedagem pendentes. |
+
+O RCF e a extensão operacional de cada titular remetem ao global. A especialização não altera as versões publicadas. As branches dev representam a integração deste ciclo. O retorno funcional continua disponível pelos caminhos originais. O corte exige eliminar o ciclo de dependências sem remover capacidades e verificar a migração em consumidores limpos.
+
+### Pesquisa ainda aberta
+
+O estudo distingue estrutura, controle, comportamento e distribuição. [Shoelace](https://shoelace.style/components/dropdown) e [Web Awesome](https://webawesome.com/docs/components/dropdown/) entram no inventário de painéis. Ainda falta comparar suas versões e o comportamento real no mesmo cenário. A consulta a [Tailwind Plus](https://tailwindcss.com/plus/ui-blocks/application-ui/application-shells/sidebar) encontrou autenticação, [Material 3](https://m3.material.io/components/navigation-drawer/overview) exigiu execução de JavaScript e a página consultada de Fluent ficou indisponível. Esses acessos não comprovam ausência de recursos. O inventário de recursos Pro, as cópias locais autorizadas e a cobertura visual completa permanecem abertos.
+
+A instalação ou atualização da governança de [Axiotrel](https://github.com/Axiotrel/governance) permanece separada desta migração documental. O fluxo gerenciado altera automações e manifestos e precisa preservar as extensões e o estado anterior. Nenhum arquivo local de extensão substitui essa instalação.
