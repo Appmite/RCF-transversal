@@ -33,6 +33,8 @@ Sem ensaio, não atribuir classe nem publicar alegação de suporte. Status de v
 
 ## G4. Contrato mínimo por componente
 
+Os [oito contratos e suas provas](CONTRATOS.md) são obrigatórios. A [pesquisa comparativa](PESQUISA.md) fundamenta as decisões e delimita o que foi observado.
+
 | Dimensão | Evidência obrigatória para aceite |
 |---|---|
 | API e ciclo de vida | Nome, versão, responsabilidade, dependências, tipos, valores padrão, slots, eventos canceláveis, retorno, erros e compatibilidade. Validar criar, conectar, atualizar, desconectar, reconectar e descartar sem resíduos ou efeitos duplicados. |
@@ -65,6 +67,8 @@ Comparar por perfil, mesmo cenário e ambiente fixado, **candidato, última vers
 - Conferir saída reproduzível, hashes, licença, ordem, cascata, especificidade, DOM, API, acessibilidade, visual e comportamento. Otimização que apenas desloca custo ou degrada uma dessas dimensões reprova. Exigir correção e novo ensaio para qualquer piora confirmada, inclusive acumulada. Preservar a versão anterior para retorno.
 
 ## G7. Pesquisa e evolução contínuas
+
+Manter o [inventário de procedência e critérios de reavaliação](ACERVO.md) por ciclo, sem versionar os arquivos externos.
 
 A cada ciclo e mudança relevante, revisar código, documentação, releases, issues, relatos e recursos livres e Pro. Iniciar por Web Awesome e Adobe Spectrum, considerar Material 3, Tailwind UI, DaisyUI, Zag.js e Shoelace, deixando Fluent por último. Ampliar referências por categoria. Manter cópias permitidas em diretório local ignorado pelo Git, com origem, revisão, data, licença, limitações de acesso e permissão de uso. Não redistribuir material restrito. Catalogar cada capacidade, custo, limitações, decisão, teste e cobertura nativa por padrão, incluindo equivalentes próprios de todos os recursos Pro pertinentes. A ausência de acesso ou paridade permanece uma lacuna explícita.
 
