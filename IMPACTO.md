@@ -1,0 +1,45 @@
+# Registro de impacto · ciclo FT-041
+
+Base de 26/12/2026. Escopo desta etapa limitado à organização, pesquisa, contratos e migração conservadora. As 15 issues estão abertas. A tabela transfere a responsabilidade pelo trabalho, preserva a discussão e os critérios no endereço original. Os identificadores FT remetem à [memória canônica](https://github.com/Appmite/Appmite/blob/dev/.agents/continue.ia). Não renumerar o histórico.
+
+| Origem | Objeto | Titular ou vínculo | Evidência ainda necessária |
+|---|---|---|---|
+| [RCF-transversal #7](https://github.com/Appmite/RCF-transversal/issues/7) | Hierarquia e sincronização | G1, G8 · seis especializações | Conferir revisões e conflitos a cada mudança |
+| [RCF-transversal #6](https://github.com/Appmite/RCF-transversal/issues/6) | Formatos | G3 · produtores, docs_site, cdn | Ensaiar HTML puro e documentar limitações por item |
+| [RCF-transversal #5](https://github.com/Appmite/RCF-transversal/issues/5) | Otimização | G6 · FT-003/026/028/030/033/036 | Comparar fonte e saídas contra as duas bases |
+| [Appmite #7](https://github.com/Appmite/Appmite/issues/7) | Variantes | Appmite · FT-004/032/038 | Ampliar casos, validar composições além das figuras |
+| [Appmite #6](https://github.com/Appmite/Appmite/issues/6) | ButtonX e MenuX | componentes · FT-016/020/027, Appmite FT-014 | Paridade antes da retirada dos caminhos antigos |
+| [Appmite #5](https://github.com/Appmite/Appmite/issues/5) | Modelos | Appmite · FT-013/014 e TODO.ia.md | Testar aninhamento no navegador e painéis avançados |
+| [RCF-transversal #4](https://github.com/Appmite/RCF-transversal/issues/4) | Contratos | G4 · componentes e consumidores | Cobrir matriz, formulários, idiomas e versões |
+| [RCF-transversal #3](https://github.com/Appmite/RCF-transversal/issues/3) | Adaptação | G5 · FT-015/032 | Testar contêiner, zoom e dispositivos |
+| [RCF-transversal #2](https://github.com/Appmite/RCF-transversal/issues/2) | Temas | G5 · FT-004/015/032 | Duas identidades × dois modos e protótipos individuais |
+| [RCF-transversal #1](https://github.com/Appmite/RCF-transversal/issues/1) | Pesquisa | G7 · todas as frentes | Completar inventário livre/Pro e reavaliar em cada ciclo |
+| [Appmite #4](https://github.com/Appmite/Appmite/issues/4) | Cisão | G1–G8 · sete repositórios, FT-041 | Provar autonomia, concluir corte e distribuição |
+| [Appmite #3](https://github.com/Appmite/Appmite/issues/3) | UX multiplataforma | G5 · FT-004/032/035 | Aprovação formal e homologação por alvo |
+| [boothtml #1](https://github.com/Appmite/boothtml/issues/1) | App Shell | boothtml · B1–B5 | Testar conectores, ordem, falhas e transferência |
+| [Appmite #2](https://github.com/Appmite/Appmite/issues/2) | Diretrizes UX | G5 · FT-004/032/038 | Organizar protótipo acessível e ajuda contextual |
+| [Appmite #1](https://github.com/Appmite/Appmite/issues/1) | Composição | Appmite · FT-002/013/014 | Comparar configurações, omissões e contratos de extensão |
+
+## Revisão de alcance G1
+
+| Repositório e base Git | Efeito e limite |
+|---|---|
+| RCF-transversal · f5f0ca6 | Recebe a parte comum de Appmite. Não adquire produto executável. |
+| [Appmite](https://github.com/Appmite/Appmite/blob/dev/RCF.md) · 833d3ed + 9707089 | Layout e hierarquia. Preserva consumo local legado enquanto há ciclo de imports. |
+| [componentes](https://github.com/Appmite/componentes/blob/dev/RCF.md) · 916856c | Recebe contratos e fontes dos dois controles. Sem aquisição do layout. |
+| [boothtml](https://github.com/Appmite/boothtml/blob/dev/RCF.md) · fd33eca | Coordena prontidão. Não adquire roteador, UI ou controle do pai. |
+| [site](https://github.com/Appmite/site/blob/dev/RCF.md) · 80ff8b2 | Apresentação institucional. Não publica pacote ou especificação. |
+| [docs_site](https://github.com/Appmite/docs_site/blob/dev/RCF.md) · f02cad4 | Consolida instruções e provas por versão. Não redefine APIs. |
+| [cdn](https://github.com/Appmite/cdn/blob/dev/RCF.md) · eb08906 | Distribuição estática. Não incorpora documentação navegável, fonte ou build. |
+
+Todos recebem G1. G2–G7 incidem sobre a superfície produzida ou distribuída. A identidade de um controle chega ao layout por contrato visual, aos canais por versão e ao orquestrador apenas se mudar a prontidão declarada. Uma troca editorial do site não altera o núcleo. Alteração de formato atinge produtor, portal e canal, e exige rever URLs no site e carregamento no consumidor. Registrar nesses casos até a conclusão de ausência de impacto.
+
+### Dependências preservadas
+
+- FT-001/005/007/008 concluídas são antecedentes. FT-009 permanece em andamento. O encerramento da [proposta externa](https://github.com/Axiotrel/governance/issues/2) não comprova atualização do consumidor. O verificador local ainda acusa o cabeçalho de archive.js.
+- FT-010/011/012/024/026 mantêm a ordem de preparação, submódulo, configuração, pacote e validação. FT-002/013/014/015/016 e FT-017 a 023 distinguem estrutura, controles, tema e integrações. A extração não antecipa entrega de adaptadores.
+- FT-003/006/025/027/028/030/032/033/036/037 continuam responsáveis por build, matriz, testes, distribuição e licenças. FT-004/035/038/039/040 mantêm demo, publicação, documentação, release e aceite. O trabalho dos canais é vinculado por referência aos critérios dessas FTs.
+- [TODO hierárquico](https://github.com/Appmite/Appmite/blob/dev/TODO.ia.md) permanece integral na origem. A árvore de autoridade pertence ao layout. A preparação inicial pertence a boothtml. Nenhum dos dois se torna obrigatório para o outro.
+- Os termos AppmiteUI e ORQEN identificam marca e proposta de evolução, respectivamente. Os repositórios ativos pertencem a Appmite. Nenhuma troca automática de domínio, nome de pacote, rota pública ou identidade de release decorre da cisão.
+
+Para repetir a revisão, registrar origem e destino por commit, deltas de G1–G8 e de cada RCF, consumidores atingidos ou excluídos com razão, provas, riscos, alternativa de retorno e estado. Não promover um conjunto incompleto.
