@@ -56,6 +56,8 @@ Testar carga fria e quente, rede 2G, offline aplicável e falha parcial. Separar
 
 ## G6. Otimização e não regressão cumulativa
 
+O [protocolo de otimização por etapa e perfil](OTIMIZACAO.md) integra este requisito. Seu estudo sistemático é obrigatório em cada cadeia de geração e distribuição.
+
 Comparar por perfil, mesmo cenário e ambiente fixado, **candidato, última versão aceita e referência histórica estável**. Registrar revisão, versões, configuração, máquina, amostras, dispersão e orçamentos antes do ensaio. Não substituir a referência por uma versão regressiva. Repetir medidas com cache frio e quente. Investigar ruído antes de aceitar. Sem base ou resultado conclusivo, manter o aceite pendente.
 
 - Fonte e construção — medir duplicação, grafo de dependências, geração, expansões Sass, tempo e memória do build. Comparar variantes de mixins, seletores, reutilização e extração por custo efetivo.
