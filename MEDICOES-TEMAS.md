@@ -216,3 +216,40 @@ Em outro ensaio, o pai definiu a cor A como rgb(1, 2, 3) e B como referência a 
 | 180 | L | 1.0000 | 0.4275 | 0.9 1 1 1 1 0.9 1 1.1 1 1 | 0.43 0.43 0.445 0.42 0.42 0.425 0.435 0.42 0.44 0.425 |
 
 **Limite de inferência.** O cenário não executa os componentes finais, nem simula todas as combinações de estados. Não há prova de consumo de memória, impressão, outros motores, tráfego frio e quente, compilação integral dos três formatos ou custo da cadeia Sass do produto. O [protocolo G6](OTIMIZACAO.md) permanece obrigatório por artefato. Nenhuma vantagem de bytes compensa uma regressão de isolamento ou interação.
+
+## Fronteira obrigatória dos dois padrões e de cada tema externo
+
+A comparação de divisão anterior vale para os módulos internos e os dois temas padrão. **Todo tema adicional sempre fica em arquivo próprio, fora do projeto.** A separação externa é premissa. Uma composição com os terceiros concatenados ao produto é inadmissível, ainda que reduza o total comprimido.
+
+Nova simulação em memória, sem criar nem versionar tema adicional. O produto tem duas paletas em dois modos, quatro contextos. O arquivo externo hipotético contém apenas os oito valores de cor de uma paleta nos dois modos no caso G. Em R e S, os quatro papéis por modo se repetem por chave de item. Reutilizar o formato experimental anterior, trocar os nomes t2 e t3 por t4 e t5 na parte externa e substituir na ordem as cores 312213, fff1dc, 795635, 276058, ccb48d, 88decb por 3a2649, fdf2ef, 6e4161, 284a61, ccb5a8, 99dfce. O fragmento não tem geometria. Minificar e comprimir os dois corpos independentemente.
+
+| N | Caso | Produto CSS | gzip | br | Externo CSS | gzip | br | br somado a frio | SHA-256¹ externo |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | G | 548 | 266 | 236 | 136 | 106 | 93 | 329 | 4ecaa70f8054 |
+| 2 | G | 554 | 271 | 242 | 136 | 106 | 93 | 335 | 4ecaa70f8054 |
+| 12 | G | 614 | 293 | 260 | 136 | 106 | 93 | 353 | 4ecaa70f8054 |
+| 42 | G | 794 | 349 | 284 | 136 | 106 | 93 | 377 | 4ecaa70f8054 |
+| 180 | G | 1622 | 602 | 396 | 136 | 106 | 93 | 489 | 4ecaa70f8054 |
+| 1 | S | 660 | 273 | 240 | 168 | 109 | 96 | 336 | 2203e9b9e2c8 |
+| 2 | S | 1301 | 356 | 300 | 328 | 131 | 113 | 413 | 77daae22730a |
+| 12 | S | 7711 | 1076 | 641 | 1928 | 306 | 196 | 837 | 41c2dcded55b |
+| 42 | S | 26941 | 3154 | 1483 | 6728 | 813 | 420 | 1903 | a4bec15dc76b |
+| 180 | S | 115399 | 13924 | 5354 | 28808 | 3402 | 1395 | 6749 | 57fc1ab505ac |
+| 1 | R | 72976 | 8703 | 3583 | 28808 | 3402 | 1395 | 4978 | 57fc1ab505ac |
+| 2 | R | 73213 | 8740 | 3567 | 28808 | 3402 | 1395 | 4962 | 57fc1ab505ac |
+| 12 | R | 75583 | 9077 | 3674 | 28808 | 3402 | 1395 | 5069 | 57fc1ab505ac |
+| 42 | R | 82693 | 9991 | 3969 | 28808 | 3402 | 1395 | 5364 | 57fc1ab505ac |
+| 180 | R | 115399 | 13924 | 5354 | 28808 | 3402 | 1395 | 6749 | 57fc1ab505ac |
+| 1 | L | 566 | 275 | 246 | 136 | 106 | 93 | 339 | 4ecaa70f8054 |
+| 2 | L | 789 | 283 | 257 | 136 | 106 | 93 | 350 | 4ecaa70f8054 |
+| 12 | L | 3019 | 347 | 307 | 136 | 106 | 93 | 400 | 4ecaa70f8054 |
+| 42 | L | 9709 | 530 | 404 | 136 | 106 | 93 | 497 | 4ecaa70f8054 |
+| 180 | L | 40483 | 1372 | 822 | 136 | 106 | 93 | 915 | 4ecaa70f8054 |
+
+¹ Prefixo do resumo do fragmento externo antes de minificar. No perfil G, o complemento permanece com 136 bytes e 93 Brotli de um a 180 seletores porque o contrato de cor é igual. Com 180, o total Brotli a frio é 396 do produto e 93 externos. Com o produto em cache e apenas uma nova paleta, são 93 de corpo adicional no modelo. Sem seleção externa, a parcela de terceiros é zero. Com a folha já em cache válido, a mudança local de modo não requer outro corpo. R e S chegam a 1.395 bytes Brotli só do complemento em 180 itens. O mecanismo L mantém a paleta pequena mas desloca custo ao produto. Esses valores não incluem versão, identificadores definitivos, integridade, declaração de camadas, cabeçalhos, latência ou regras de tema pleno.
+
+### Ativação, ausência e ordem
+
+No mesmo Chrome offline, inserir as duas folhas minificadas de G com 12 seletores em elementos de estilo separados em memória. Observar texto do hospedeiro, do pai no contexto t3 e do filho com reserva própria. O filho exibiu 20/32/48 inicialmente, 58/38/73 no externo claro, 253/242/239 no externo escuro e 240/242/244 na remoção com reserva escura. Hospedeiro e pai mantiveram respectivamente 0/0/0 e 255/241/220.
+
+Inserir o complemento antes da base sem controlar a cascata fez a reserva escura vencer indevidamente. Repetir com uma ordem de camadas idêntica declarada em ambas as folhas, camada de base antes da externa, manteve 253/242/239. Remover a externa recuperou 240/242/244. O ensaio comprova o risco da ordem entre regras normais de mesma especificidade. Não mede download de arquivo físico, compatibilidade de navegador antigo, políticas de rede nem segurança de CSS arbitrário.

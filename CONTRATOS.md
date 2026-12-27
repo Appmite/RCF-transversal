@@ -81,6 +81,8 @@ Aplicar WCAG 2.2 AA. Verificar contraste mínimo de 4,5:1 em texto normal e 3:1 
 
 ### C7.1 Cor, direção e identidade
 
+Aplicar [Temas, modos e limites de personalização](TEMAS.md). Somente os dois padrões pertencem ao projeto. Cada tema adicional permanece em arquivo CSS externo próprio, com os dois modos, sob responsabilidade do autor e do consumidor. Contabilizar [os custos em separado](MEDICOES-TEMAS.md).
+
 Separar tema, modo e estado. Nomear a finalidade de cada valor público, tipo, origem, valor padrão, precedência e escopo. O valor local explícito vence a herança permitida e a ausência de ambos usa o padrão documentado. Uma chave inválida exige diagnóstico. Diferenciar fonte de configuração, representação de autoria, propriedade CSS pública e identificador interno gerado. A ordem dos arquivos não pode alterar o significado de uma propriedade publicada ou de uma folha carregada separadamente.
 
 Para cada combinação G5, comparar chaves declaradas, lidas, geradas e efetivamente aplicadas. Reprovar ausência de chave obrigatória, colisão, referência circular, substituição inerte ou alteração de irmão independente. Verificar tema do pai e modo do filho, inversão da ordem de carga, retorno ao padrão, remoção do escopo e preferência do sistema sem script. Testar também foco e erro. Fonte externa indisponível não pode ocultar conteúdo nem impedir uso. O padrão de intercâmbio de design não cria dependência de execução.

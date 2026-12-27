@@ -38,4 +38,6 @@ O [ensaio de componentes](https://github.com/Appmite/componentes/blob/df43861/ES
 
 ## Decisão
 
+Na [comparação de custo de temas](MEDICOES-TEMAS.md) separar os dois padrões internos e cada folha externa, inclusive no relatório por perfil. Medir produto sozinho, produto com um tema externo, duas regiões com temas diferentes, novo modo do mesmo tema, remoção, troca de versão e falha de carga. Medir a parcela incremental e o total observado. Não deslocar para o consumidor o custo de registrar exceções vazias nem usar a economia de concatenar temas externos como justificativa para incorporá-los ao produto.
+
 O produtor DEVE apresentar para cada versão o registro de hipótese, alternativas descartadas, resultado por perfil e estratégia de retorno. O canal verifica os bytes efetivamente recebidos e a documentação identifica as combinações provadas. Mudança de compilador, geração, hospedagem, dependência ou prática relevante reabre a comparação, mesmo sem mudança funcional aparente.

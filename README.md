@@ -12,6 +12,10 @@ JeanCarloEM
 
 [Appmite/RCF-transversal](https://github.com/Appmite/RCF-transversal)
 
+## Personalização
+
+Consultar [contrato de temas e estudos](TEMAS.md) e [medições de seleção e entrega externa](MEDICOES-TEMAS.md).
+
 ## Licença
 
 [Mozilla Public License 2.0](LICENSE)
