@@ -133,3 +133,19 @@ Não substituir o §15 histórico, nem instalar gerador, tema, pacote, registro 
 | boothtml bfa1e22 | [B6.3](https://github.com/Appmite/boothtml/blob/dev/RCF.md) distingue disponibilidade da base e ativação externa opcional. |
 
 Concluir a especificação comum não implica implementar ou aprovar os controles. O ensaio de seletores sintéticos orienta a escolha de granularidade. Não substitui as provas G3–G6 por artefato. Continuam pendentes a confirmação dos desenhos, a prova de equivalência, o custo no alvo real e a compatibilidade por versão. Nenhuma folha adicional, código de produto ou pacote foi incorporado.
+
+## Revisão 07 · personalização por parte e componente
+
+Especialização de [G5](RCF.md), [temas §2–5](TEMAS.md) e [pesquisa por controles](https://github.com/Appmite/componentes/blob/dev/especificacoes/README.md) para [temas #2](https://github.com/Appmite/RCF-transversal/issues/2), [adaptação #3](https://github.com/Appmite/RCF-transversal/issues/3) e [otimização #5](https://github.com/Appmite/RCF-transversal/issues/5). A família visual identifica reuso possível, mas não determina quais partes de cada ID admitem ajuste. Fechar essa lacuna no titular, sem ampliar os poderes de uma folha por ser interna ou pela categoria de uso do item.
+
+| Base dev | Decisão e fronteira após revisão |
+|---|---|
+| RCF-transversal 0d8547e | Registrar impacto e retorno. Permanecem G3–G7, as camadas, os dois padrões, os dois modos e a distribuição externa. |
+| componentes a26c643 | Especializar C1.1 com as permissões cumulativas, partes protegidas e casos de prova por ficha. Controlar exposição por perfil e versão sem criar variáveis por ID. |
+| docs_site 7a2c422 | Em D4.5 conduzir o autor à decisão por ficha, inclusive em composição e sem ajuste adicional. |
+| Appmite a0e08b6 | §5.3 e §17.2 continuam regendo a malha hospedeira. Nenhuma autorização sobre controles internos decorre de uma área de layout. Sem novo contrato local. |
+| site 90a1c58 | S4.4 já separa planejamento e disponibilidade. Nenhuma nova oferta a divulgar. |
+| cdn 149e5cb | A4.4 já protege a interface e exclui terceiros. Não há nova entrada a distribuir. |
+| boothtml bfa1e22 | B6.3 já separa prontidão do padrão e escolha externa. Nenhum ponto novo de inicialização. |
+
+Verificar a correspondência com o catálogo, as fichas, o reuso e os complementos comerciais. Preservar todos os vínculos de evidência. Em divergência suspender a combinação afetada e conservar a última base compatível. O detalhamento documental não autoriza publicação ou encerramento de provas funcionais.
