@@ -67,3 +67,17 @@ As conclusões abaixo registram o ponto de partida. A [segunda coleta](PESQUISA.
 O estudo distingue estrutura, controle, comportamento e distribuição. [Shoelace](https://shoelace.style/components/dropdown) e [Web Awesome](https://webawesome.com/docs/components/dropdown/) entram no inventário de painéis. Ainda falta comparar suas versões e o comportamento real no mesmo cenário. A consulta a [Tailwind Plus](https://tailwindcss.com/plus/ui-blocks/application-ui/application-shells/sidebar) encontrou autenticação, [Material 3](https://m3.material.io/components/navigation-drawer/overview) exigiu execução de JavaScript e a página consultada de Fluent ficou indisponível. Esses acessos não comprovam ausência de recursos. O inventário de recursos Pro, as cópias locais autorizadas e a cobertura visual completa permanecem abertos.
 
 A instalação ou atualização da governança de [Axiotrel](https://github.com/Axiotrel/governance) permanece separada desta migração documental. O fluxo gerenciado altera automações e manifestos e precisa preservar as extensões e o estado anterior. Nenhum arquivo local de extensão substitui essa instalação.
+
+## Revisão conjunta 04
+
+| Titular e base dev | Impacto após confronto com G1–G8 e contratos locais |
+|---|---|
+| RCF-transversal be2ab0f | C1 recebe o §11 do layout. C5 separa erro de dado e falha de operação. C7 separa chave pública e identificador gerado. Manter os oito grupos. |
+| Appmite 31f1ea8 | Referenciar C1, distinguir direção, agrupamento e autoria de tema. Desenhos de composição continuam no layout. Quatro recortes de formulário transferidos com prova de identidade. |
+| componentes 244eb2b | Controle e painel têm autoridades distintas. Receber common, cadeia de reprodução e desenhos em 0aed677. A cadeia antiga não atende C7. |
+| boothtml 131e97d | B6 distingue falha da etapa e mensagem do hospedeiro. 674 caminhos classificados em a9f0855, sem transpor assets legados ao canal. |
+| docs_site 40b2ac0 | Explicar caminho mínimo, acionamento, retomada e limites do exemplo. Não manter segunda cópia do protótipo. |
+| site 0e53560 | Separar consulta de projeto, ensaio e obtenção de versão apta. Não centralizar o manual nem simular instalação. |
+| cdn 847b547 | Verificar folhas simultâneas e origem dos assets. Não incorporar tema de documento, material de autoria nem coleta de erros do produto. |
+
+Em Appmite, 0a5d123 concluiu a transferência dos recortes e 9769ab2 revisou os nomes dos links de conjunto. O corte da fachada antiga, a alteração do gerador de temas, a mudança de URLs e a publicação continuam impedidos pelas provas de autonomia e aceitação ainda ausentes.

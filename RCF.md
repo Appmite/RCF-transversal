@@ -33,7 +33,7 @@ Sem ensaio, não atribuir classe nem publicar alegação de suporte. Status de v
 
 ## G4. Contrato mínimo por componente
 
-Os [oito contratos e suas provas](CONTRATOS.md) são obrigatórios. A [pesquisa comparativa](PESQUISA.md) fundamenta as decisões e delimita o que foi observado.
+Os [oito contratos e suas provas](CONTRATOS.md) são obrigatórios. Incluem a fronteira do diagnóstico técnico em C1.1, a recuperação de erro em C5.1 e a identidade visual por escopo em C7.1. A [pesquisa comparativa](PESQUISA.md) fundamenta as decisões e delimita o que foi observado.
 
 | Dimensão | Evidência obrigatória para aceite |
 |---|---|

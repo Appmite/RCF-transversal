@@ -8,6 +8,16 @@ Cada entrada DEVE declarar escopo, versão, atributos serializáveis e reflexão
 
 A instância DEVE aceitar construção, associação ao hospedeiro, configuração, ativação, atualização e descarte. A montagem repetida não duplica ouvintes, observadores, rede ou timers. A desmontagem encerra recursos próprios, invalida respostas atrasadas e preserva recursos alheios. Reconexão revalida contexto. Com SSR, a hidratação não pode repetir ação do usuário, perder edição ou trocar identidade de controle. Exigir cenário de montagem, remoção e reinserção sob outra raiz.
 
+### C1.1 Diagnóstico, configuração e falha de provedor
+
+Transferência integral do [§11 de Appmite](https://github.com/Appmite/Appmite/blob/31f1ea8778ac6121f55a9d8feea7858f0c9d79a6/RCF.md) para as bibliotecas e integrações da organização.
+
+Logger configurável centraliza warn/error de desenvolvimento. Biblioteca NÃO DEVE emitir `console` arbitrário em produção, registrar segredo/conteúdo do consumidor, executar `eval` de entrada externa ou injetar HTML não confiável. Diagnóstico DEVE identificar componente, escopo, violação e correção; modo estrito PODE transformar violação estrutural em erro.
+
+Hooks e configuração externa DEVEM ser validados antes do uso. Provider que falhar DEVE degradar para equivalente configurado, conteúdo textual/acessível ou erro controlado; nunca travar indefinidamente a página.
+
+O registro técnico fica com o produtor da falha. A superfície que atende a pessoa informa a operação afetada e como retomá-la, na língua do contexto. Só uma superfície anuncia o mesmo evento. Recusar configuração inválida antes de alterar o hospedeiro. Para provar o limite, provocar a ausência de um opcional e depois a indisponibilidade de um requisito essencial. Verificar separadamente recuperação, mensagem, foco, descarte e ausência de dados do consumidor nos registros. Aplicar também aos exemplos. Um canal estático sem biblioteca própria verifica apenas os artefatos e mensagens sob sua responsabilidade. Nenhum coletor ou serviço de telemetria passa a ser obrigatório.
+
 ## C2 · Estado, evento e precedência
 
 | Eixo | Regra verificável |
@@ -51,6 +61,12 @@ Usar form, label, input, select, textarea, fieldset e legend quando suficientes.
 | Hierarquia ou inclusão dinâmica | Declarar se serializa folhas ou grupo, como propaga seleção parcial, quando remover um campo do envio e como restaurar o padrão. |
 | Inválido, recuperação e reset | Bloquear submissão inválida conforme validação contratada. Explicar o erro junto ao campo e limpar a mensagem personalizada após correção. Reset recupera valor e estado inicial. |
 
+### C5.1 Recuperação de erro
+
+Um campo inválido conserva rótulo, instrução, valor recuperável e motivo associado. Explicar como corrigir. Não depender exclusivamente de cor, ícone, placeholder ou aviso temporário. Não deslocar foco a cada tecla. Após envio inválido em tarefa curta e com um erro orientável, apresentar a primeira correção no campo. Com erros distribuídos ou fora de vista, dar ao resumo um título, mensagens equivalentes às locais e destinos operáveis que revelem cada campo. No fluxo aprimorado, encaminhar o foco uma única vez ao resumo ou ao primeiro campo, conforme o caso. No fluxo nativo, respeitar a validação do navegador e demonstrar o caminho de correção sem script. Não simular sucesso.
+
+Falha de transporte não invalida um valor por si só. Manter o contexto, indicar o que foi preservado, oferecer retomada sem duplicar envio e descartar resposta obsoleta. Ensaiar campo dentro de painel recolhido, cabeçalho fixo, teclado virtual, duas instâncias e erro corrigido em apenas uma. Não gravar o conteúdo do formulário para viabilizar o ensaio.
+
 ## C6 · Adaptação local
 
 Dimensionamento arbitrário fixo em px, pt ou unidade análoga NÃO DEVE ser usado. Uma exceção exige registrar a alternativa relativa testada e a razão mensurada de inferioridade. Larguras de ensaio em CSS px não prescrevem dimensões de estilo. Priorizar em/rem para proporção tipográfica, percentuais e faixas intrínsecas para regiões, unidades de viewport adequadas ao teclado e barras móveis. Avaliar min-content e max-content em textos sem quebra, minmax para faixas e clamp para limites fluidos. Provar que a ampliação ainda funciona.
@@ -62,6 +78,14 @@ A janela informa ambiente e orientação. O contêiner informa a largura realmen
 O titular DEVE resolver idioma e direção por escopo, aceitar sobrescrita local e aplicar propriedades lógicas. Testar pt-BR, idioma com expansão textual, árabe RTL, trecho misto com identificadores e idioma sem espaços. Validar plurais pelo locale, moeda e unidade explícitas, data com fuso definido e valor serializado independente da apresentação. Não concatenar fragmentos de sentença que impeçam tradução.
 
 Aplicar WCAG 2.2 AA. Verificar contraste mínimo de 4,5:1 em texto normal e 3:1 em texto grande e informação gráfica essencial, observando escopo e exceções da norma. Alvos de ponteiro devem atender ao critério 2.5.8, incluindo as condições de espaçamento ou exceção aplicável. Testar forced-colors, redução de movimento, zoom, foco não encoberto, navegação sem ponteiro e mensagens de estado sem roubar foco. Nome, papel e valor devem ser perceptíveis por tecnologia assistiva. Ajuda contextual disponível por teclado e toque, dispensável sem perda de contexto.
+
+### C7.1 Cor, direção e identidade
+
+Separar tema, modo e estado. Nomear a finalidade de cada valor público, tipo, origem, valor padrão, precedência e escopo. O valor local explícito vence a herança permitida e a ausência de ambos usa o padrão documentado. Uma chave inválida exige diagnóstico. Diferenciar fonte de configuração, representação de autoria, propriedade CSS pública e identificador interno gerado. A ordem dos arquivos não pode alterar o significado de uma propriedade publicada ou de uma folha carregada separadamente.
+
+Para cada combinação G5, comparar chaves declaradas, lidas, geradas e efetivamente aplicadas. Reprovar ausência de chave obrigatória, colisão, referência circular, substituição inerte ou alteração de irmão independente. Verificar tema do pai e modo do filho, inversão da ordem de carga, retorno ao padrão, remoção do escopo e preferência do sistema sem script. Testar também foco e erro. Fonte externa indisponível não pode ocultar conteúdo nem impedir uso. O padrão de intercâmbio de design não cria dependência de execução.
+
+O nome acessível contém as palavras que identificam a ação visível. Distinguir comandos repetidos pelo contexto. Testar comando por voz, ordem do teclado e leitura inclusive depois de mudar a direção local. Um desenho com texto e links não prova o nome computado do controle final.
 
 ## C8 · Entradas seletivas
 
