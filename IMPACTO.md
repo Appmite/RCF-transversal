@@ -189,3 +189,19 @@ Conferir todas as chaves, cobertura das partes autorizadas, pares de leitura e c
 Verificadas grafias únicas, referências de reserva, alcance das exceções, correspondência com as fichas e reprodução dos nove perfis aritméticos. Nos quatro desenhos conferidos cinco papéis cromáticos e o raio por contexto. Na paleta proposta, 416 comparações positivas, 16 contatos indevidos rejeitados e separações verificadas numericamente. Não há prova de contraste renderizado ou de otimização do artefato.
 
 Antes da promoção, o titular do layout deve resolver o defeito de captura de chaves e demonstrar compatibilidade dos caminhos antigos. A aprovação dos padrões, o aceite da interpretação de raiz na integração parcial, a prova G3 por função, o ensaio em alvos reais e a comparação de tarefas com usuários seguem pendentes. Mudanças restritas a documentação. Nenhuma issue encerrada por esta análise.
+
+## Revisão 09 · decisões e sequência de engenharia
+
+Consulta integral das bases de [issues](CICLO-04.md) preservadas, reconferidas nas 11 abertas da organização. A revisão fecha decisões da [auditoria 08](AVALIACAO-VARIAVEIS.md) e acrescenta critérios para o percurso até a aprovação. Mantém a ordem de RCF #2 e Appmite #3, os dois padrões, os três formatos, a titularidade e as provas de todos os itens. O estudo compara referências públicas, oito distribuições locais e o fluxo de geração histórico. Nenhum arquivo de produto a gerar, deslocar ou substituir.
+
+| Titular e base dev | Lacuna identificada e alcance da revisão |
+|---|---|
+| RCF-transversal c2b1861 | Consolidar engenharia por risco, evidência antes e depois de produção, passagem G3/G5/G6, primeira referência, escopo, falha opcional e rastreabilidade. |
+| Appmite a0e08b6 | §5.3, §13–14 e FT-015. Especificar conciliação da fonte, evitar dependência circular entre especificar e implementar, explicitar corte FT-041 antes de FT-040. Não alterar gerador nem legado. |
+| componentes abcd01a | C1.1 e C5. Vincular o planejamento por ID à cobertura do conjunto e às provas críticas por tarefa, distinguir ausência de vínculo de ausência de capacidade. |
+| boothtml bfa1e22 | B6.3. Resolver espera estrita, troca em trânsito e falha opcional sem declarar a extensão pronta. Não tocar nas 14 alterações locais anteriores. |
+| docs_site a0aada0 | D4.5. Diferenciar ficha de projeto, evidência do autor e prova reproduzível da versão, incluindo alternativa parcial. |
+| cdn 149e5cb | A4.4. Provar identidade do contrato e reversão de uma combinação de entrega, sem hospedar extensões. |
+| site 90a1c58 | S4.4. Publicar cobertura com denominador, limites e retirada coordenada de alegação sem sustentação. |
+
+Aplicar G1 em todos os titulares e validar referências, integridade dos catálogos, dependências, exemplos e revisões. Preservar o último conjunto aceito se uma dependência falhar. A decisão normativa não substitui a autorização de mudar software nem o aceite de uma issue.
