@@ -177,3 +177,15 @@ Bases dev conferidas nos sete repositórios. Das 11 issues abertas, [pesquisa #1
 | site 90a1c58 | S4.4 não anuncia disponibilidade pelo planejamento. Manter remissão ao guia. |
 
 Conferir todas as chaves, cobertura das partes autorizadas, pares de leitura e custos delimitados. Nenhuma edição de fontes executáveis, aprovação visual ou retirada de caminho anterior. Para reverter uma combinação recusar a folha e manter a última base compatível.
+
+### Resultado documental da revisão 08
+
+| Revisões | Evidências e efeito |
+|---|---|
+| RCF-transversal 87fb76d, 1ae3084 e fechamento desta revisão | [Registro CSS](VARIAVEIS.md) e [auditoria de prontidão](AVALIACAO-VARIAVEIS.md). Definidos 47 nomes de cor, 66 de métricas e 2 de composição. Dentre as métricas, 16 de sistema, 39 de família e 11 exceções locais. Fechamento ajusta a conta de A033 e registra a origem das referências visuais. |
+| componentes 33c6d25 e abcd01a | [Matriz de vínculos](https://github.com/Appmite/componentes/blob/abcd01a7e4a1b0c6fc9e8c982faa8af27003f655/VARIAVEIS.md). Cobertos os 180 IDs, inclusive as três exclusões. Mantidas 150 permissões de composição e 27 limites de métrica. Separada a guia de redimensionamento de A033 da pista de B032. |
+| docs_site a0aada0 | [Consulta por parte](https://github.com/Appmite/docs_site/blob/a0aada0024de567c302d7a18be1620f47848766f/AUTORIA-TEMAS.md) e diagnóstico de valores inertes sem duplicar o catálogo. |
+
+Verificadas grafias únicas, referências de reserva, alcance das exceções, correspondência com as fichas e reprodução dos nove perfis aritméticos. Nos quatro desenhos conferidos cinco papéis cromáticos e o raio por contexto. Na paleta proposta, 416 comparações positivas, 16 contatos indevidos rejeitados e separações verificadas numericamente. Não há prova de contraste renderizado ou de otimização do artefato.
+
+Antes da promoção, o titular do layout deve resolver o defeito de captura de chaves e demonstrar compatibilidade dos caminhos antigos. A aprovação dos padrões, o aceite da interpretação de raiz na integração parcial, a prova G3 por função, o ensaio em alvos reais e a comparação de tarefas com usuários seguem pendentes. Mudanças restritas a documentação. Nenhuma issue encerrada por esta análise.

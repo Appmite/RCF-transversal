@@ -29,6 +29,8 @@ Roteiro de migração futura para o titular. Capturar mapa e consumidores por re
 
 ## 2. Teste de contraste e contato
 
+Partir dos [quatro desenhos de formulário](https://github.com/Appmite/componentes/tree/9e3df50/docs/prototipos/ampliacao). As cores de página, superfície, marca usada como ação, texto principal e erro retomam, nessa ordem, os dois fundos iniciais, a marca, o título e o contorno de erro. O raio de controle toma 5 e 16 unidades como referências relativas a uma base de projeto de 16 unidades por rem. A conversão é uma decisão de autoria, sem assumir o tamanho real da fonte do usuário. Os demais valores são propostas de sistema. O desenho não certifica o resultado no navegador.
+
 Cálculo sobre os valores opacos da tabela, sem renderização, em cada um dos quatro contextos. Aplicar [luminância relativa e razão de contraste](https://www.w3.org/TR/WCAG22/#dfn-relative-luminance) com canais sRGB normalizados, limiar 0,04045, pesos 0,2126, 0,7152 e 0,0722 e acréscimo de 0,05 a cada luminância. Decisão sem arredondamento. A convenção de 3 para 1 nas linhas gráficas é um piso de projeto para os pares examinados. Verificar a aplicabilidade de cada critério e a composição real no aceite.
 
 | Prova por modo | Conjuntos cruzados pelos sufixos do registro | Casos nos quatro contextos | Menor razão |
@@ -57,7 +59,7 @@ Modelo aritmético em memória dos nomes e valores documentados, sem gerar CSS. 
 | E001 E003 | 25 | 17 | 1 | 43 | 908 | 3622 | 2662 |
 | E019 E020 | 15 | 13 | 2 | 30 | 632 | 2496 | 1738 |
 | B032 | 11 | 10 | 2 | 23 | 496 | 1978 | 1313 |
-| A033 | 24 | 14 | 2 | 40 | 821 | 3278 | 2467 |
+| A033 | 24 | 14 | 2 | 40 | 823 | 3290 | 2451 |
 | A053 | 24 | 10 | 2 | 36 | 792 | 3174 | 2432 |
 | A062 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 42 essenciais | 33 | 51 | 2 | 86 | 1812 | 7224 | 4720 |
