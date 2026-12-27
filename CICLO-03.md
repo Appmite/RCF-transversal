@@ -23,7 +23,7 @@ Revisão consolidada de 26 e 27/12/2026, com datas em UTC. A organização tinha
 | Titular | Base → evidência em dev | Atribuição e decisão |
 |---|---|---|
 | RCF-transversal | cdc7855 → 07b4b5a e 9bc2284 | Recebe a orientação geral de autoria e interação. O conteúdo específico dos quadros permanece local. |
-| Appmite | 820dcc5 → 8d59025 | Recebe o caso de uso de G5 e o mapa dos oito elementos estruturais. Preserva o TODO e a fachada. |
+| Appmite | 820dcc5 → 31f1ea8 | Recebe o caso de uso de G5 e o mapa dos oito elementos estruturais com os vínculos para os módulos de origem. Preserva o TODO e a fachada. |
 | componentes | 9d40592 → 244eb2b | Recebe as fichas dos dois controles, regras sobre omissão, dados auxiliares e foco. Não assume autoridade sobre o layout. |
 | boothtml | e5f8403 → 131e97d | Define como provar progresso e desfecho. O consumidor mantém a apresentação e a continuidade do trabalho. |
 | site | 5428cf6 → 0e53560 | Detém os destinos institucionais. Os endereços previstos não substituem as URLs configuradas sem prova. |
