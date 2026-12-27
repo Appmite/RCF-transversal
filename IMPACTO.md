@@ -1,6 +1,6 @@
 # Registro de impacto · ciclo FT-041
 
-Base de 26/12/2026. Escopo desta etapa limitado à organização, pesquisa, contratos e migração conservadora. As 15 issues estão abertas. A tabela transfere a responsabilidade pelo trabalho, preserva a discussão e os critérios no endereço original. Os identificadores FT remetem à [memória canônica](https://github.com/Appmite/Appmite/blob/dev/.agents/continue.ia). Não renumerar o histórico.
+Base de 26/12/2026. Escopo desta etapa limitado à organização, pesquisa, contratos e migração conservadora. As 15 issues estavam abertas no levantamento inicial. Consultar o [balanço posterior e os quatro encerramentos](CICLO-02.md). A tabela transfere a responsabilidade pelo trabalho, preserva a discussão e os critérios no endereço original. Os identificadores FT remetem à [memória canônica](https://github.com/Appmite/Appmite/blob/dev/.agents/continue.ia). Não renumerar o histórico.
 
 | Origem | Objeto | Titular ou vínculo | Evidência ainda necessária |
 |---|---|---|---|
@@ -58,7 +58,9 @@ Para repetir a revisão, registrar origem e destino por commit, deltas de G1–G
 
 O RCF e a extensão operacional de cada titular remetem ao global. A especialização não altera as versões publicadas. As branches dev representam a integração deste ciclo. O retorno funcional continua disponível pelos caminhos originais. O corte exige eliminar o ciclo de dependências sem remover capacidades e verificar a migração em consumidores limpos.
 
-### Pesquisa ainda aberta
+### Limitações na primeira coleta
+
+As conclusões abaixo registram o ponto de partida. A [segunda coleta](PESQUISA.md) inclui a inspeção dos pacotes, inclusive Material Web e Fluent, e o [inventário](INVENTARIO.md) delimita as capacidades Pro observáveis.
 
 O estudo distingue estrutura, controle, comportamento e distribuição. [Shoelace](https://shoelace.style/components/dropdown) e [Web Awesome](https://webawesome.com/docs/components/dropdown/) entram no inventário de painéis. Ainda falta comparar suas versões e o comportamento real no mesmo cenário. A consulta a [Tailwind Plus](https://tailwindcss.com/plus/ui-blocks/application-ui/application-shells/sidebar) encontrou autenticação, [Material 3](https://m3.material.io/components/navigation-drawer/overview) exigiu execução de JavaScript e a página consultada de Fluent ficou indisponível. Esses acessos não comprovam ausência de recursos. O inventário de recursos Pro, as cópias locais autorizadas e a cobertura visual completa permanecem abertos.
 
