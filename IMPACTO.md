@@ -221,3 +221,19 @@ Aplicar G1 em todos os titulares e validar referências, integridade dos catálo
 Revalidados os vínculos das 180 fichas, 115 nomes CSS, nove recortes de custo, quatro bases de desenho por tema e modo, 416 comparações positivas, 16 contatos negativos e as delimitações de trilha. Inspeção de oito pacotes do acervo sem execução. Verificação de RCF local passou. O verificador geral de Appmite permanece bloqueado pelo cabeçalho de archive.js em FT-009. As alterações locais preexistentes de boothtml ficam fora desta entrega.
 
 As decisões documentais não corrigem a execução do gerador, não aprovam protótipos nem encerram issues. Manter a etapa individual condicionada ao aceite do conjunto. Faltam evidências de uso, aprovação visual, homologação funcional e comparação dos artefatos reais. Sem alteração de produto.
+
+## Revisão 10 · entrada nas provas de projeto
+
+Base imutável antes da revisão. [Ordem aprovada como regra de trabalho](ENGENHARIA.md) registrada em e35964c e [primeira ação da revisão 09](CICLO-09.md#ordem-concreta-dos-próximos-trabalhos). A consulta das 11 issues abertas não encontrou alteração dos corpos em relação à revisão 09. Escopo das etapas 3 e 4, sem aprovação de desenho, alteração executável ou entrega de versão.
+
+| Titular e base dev | Impacto direto ou indireto a conferir |
+|---|---|
+| [site 6742019](https://github.com/Appmite/site/tree/6742019bd76e52c5ae4038555ea1cf551c9d7c8a) | S4.5. Conservar o denominador. Sem nova alegação comercial. |
+| [cdn 3dcd1b9](https://github.com/Appmite/cdn/tree/3dcd1b9b9e7aed36486cb90b3683bdb41319eb45) | A4.5. Distinguir endereço, artefato e suporte verificado. Sem promoção nem nova entrada. |
+| [RCF-transversal 4122e4c](https://github.com/Appmite/RCF-transversal/tree/4122e4ca33a67252b2a732ba9bade363f7a9043e) | G1–G8, issues 1, 2, 3 e 6. Manter sequência e confrontar autoria, reversão e inventário por formato antes da revisão visual. |
+| [boothtml dcd1640](https://github.com/Appmite/boothtml/tree/dcd16403279c8f27ca3a908576f3cf03bffa07e6) | B6.3–4, issue 1. Examinar a procedência das publicações, sem incluir a árvore local divergente ou alterar o carregador. |
+| [Appmite 79da0eb](https://github.com/Appmite/Appmite/tree/79da0eb98e61e0bb9b48d0a8118634376c353177) | Issues 1–4, 6 e 7. Confrontar FT-013, FT-015 e FT-041 com a origem, estrutura e saídas históricas. Manter fachada e gerador intocados. |
+| [docs_site f1e7ab6](https://github.com/Appmite/docs_site/tree/f1e7ab6ef1b438c664b0ca2de7280e8ef590eb38) | D4.5–6. Distinguir expectativa e prova por formato. Sem exemplo executável ou instrução de instalação. |
+| [componentes b2d150e](https://github.com/Appmite/componentes/tree/b2d150eea682fe5aa13db7f2670e5b1bf869a6fa) | C5.5. Decompor as tarefas do catálogo por operação, alternativa e resultado a verificar. Sem classificação de compatibilidade. |
+
+Os quatro consumidores conservam seus contratos. Reabrir a especialização afetada se a inspeção revelar incompatibilidade. A evidência de distribuição de um titular não comprova a de outro. Preservar o histórico e os casos anteriores.
