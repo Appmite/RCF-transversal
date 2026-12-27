@@ -149,3 +149,15 @@ Especialização de [G5](RCF.md), [temas §2–5](TEMAS.md) e [pesquisa por cont
 | boothtml bfa1e22 | B6.3 já separa prontidão do padrão e escolha externa. Nenhum ponto novo de inicialização. |
 
 Verificar a correspondência com o catálogo, as fichas, o reuso e os complementos comerciais. Preservar todos os vínculos de evidência. Em divergência suspender a combinação afetada e conservar a última base compatível. O detalhamento documental não autoriza publicação ou encerramento de provas funcionais.
+
+### Resultado documental da revisão 07
+
+| Revisão | Controle da mudança |
+|---|---|
+| RCF-transversal f345c2f | Delimitação da revisão nos sete repositórios, sem alteração do contrato superior. |
+| componentes 3207038, ca8c9ce e 9e3df50 | [Permissões](https://github.com/Appmite/componentes/blob/9e3df5034616d45302d1f9327931a3aace059c1a/PERSONALIZACAO.md) e [fichas por ID](https://github.com/Appmite/componentes/blob/9e3df5034616d45302d1f9327931a3aace059c1a/especificacoes/README.md). Nas 12 seções, os 180 blocos associam família, cores, métricas, composição e restrição individual. |
+| docs_site 2a113e8 | [Percurso do autor](https://github.com/Appmite/docs_site/blob/2a113e87b2e3cf81fd507accb5b44b506eb71791/AUTORIA-TEMAS.md) com B032 e A033, limite de E008 e proteção de A062. |
+
+Conferência documental contra a26c643 e a matriz de reuso. Retirando apenas os novos blocos da comparação, os 12 capítulos reproduzem integralmente os textos anteriores. Conferidos nomes, IDs, famílias, 180 restrições individuais distintas, 1.005 vínculos, 807 intervalos, 25.019 observações, 18 referências comerciais e 12 relatos. Dos 177 controles com ajustes de cor e métrica, 150 admitem composição em ao menos uma variante e 27 mantêm a estrutura. B069, A062 e A065 protegem funções assistivas sem ajuste direto.
+
+Somente Markdown. Ficam pendentes a aprovação visual nos quatro contextos, a identificação dos pontos realmente publicados, as provas de retirada e isolamento de folhas externas, de funcionamento e de custo nos alvos. Nenhuma issue de entrega funcional é encerrada por esta especificação.
