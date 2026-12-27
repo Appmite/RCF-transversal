@@ -161,3 +161,19 @@ Verificar a correspondência com o catálogo, as fichas, o reuso e os complement
 Conferência documental contra a26c643 e a matriz de reuso. Retirando apenas os novos blocos da comparação, os 12 capítulos reproduzem integralmente os textos anteriores. Conferidos nomes, IDs, famílias, 180 restrições individuais distintas, 1.005 vínculos, 807 intervalos, 25.019 observações, 18 referências comerciais e 12 relatos. Dos 177 controles com ajustes de cor e métrica, 150 admitem composição em ao menos uma variante e 27 mantêm a estrutura. B069, A062 e A065 protegem funções assistivas sem ajuste direto.
 
 Somente Markdown. Ficam pendentes a aprovação visual nos quatro contextos, a identificação dos pontos realmente publicados, as provas de retirada e isolamento de folhas externas, de funcionamento e de custo nos alvos. Nenhuma issue de entrega funcional é encerrada por esta especificação.
+
+## Revisão 08 · variáveis CSS e prontidão competitiva
+
+Bases dev conferidas nos sete repositórios. Das 11 issues abertas, [pesquisa #1](https://github.com/Appmite/RCF-transversal/issues/1), [temas #2](https://github.com/Appmite/RCF-transversal/issues/2), [adaptação #3](https://github.com/Appmite/RCF-transversal/issues/3) e [formatos #6](https://github.com/Appmite/RCF-transversal/issues/6) afetam diretamente a decisão. Manter a exigência de G6 e os limites de [titularidade](https://github.com/Appmite/Appmite/issues/6). Problemas a dirimir antes do aceite incluem a raiz do documento em integração parcial, a geração de nomes dependente da ordem, as permissões da paleta sem nomes normativos e a lacuna entre requisito e prova de operação sem script.
+
+| Titular e origem | Decisão e dependência |
+|---|---|
+| RCF-transversal 00c3a66 | Especializar TEMAS §3 e C7.1 com registro único, tipos, resolução, valores, estudo de riscos e custo por perfil. Critérios anteriores de G3–G7 continuam obrigatórios. |
+| componentes 9e3df50 | Vincular propriedades e permissões das fichas aos nomes canônicos por ID. Não promover conteúdo ou estado funcional a variável. |
+| docs_site 2a113e8 | Explicar consulta, escolhas e recusa de combinação ausente na versão, sem manter outro dicionário. |
+| Appmite a0e08b6 | FT-015, §5.3 e §10.1 já remetem ao contrato e à estabilidade pública. Analisar gerador e escopo como evidência de risco. Correção de código e homologação de migração ficam pendentes no titular. |
+| boothtml bfa1e22 | B6.3 mantém a base utilizável sem complemento. A nomenclatura não cria carregador, registro nem preferência persistida. |
+| cdn 149e5cb | A4.4 já proíbe renomear interface pública ou agregar folha externa. Sem novo artefato a publicar. |
+| site 90a1c58 | S4.4 não anuncia disponibilidade pelo planejamento. Manter remissão ao guia. |
+
+Conferir todas as chaves, cobertura das partes autorizadas, pares de leitura e custos delimitados. Nenhuma edição de fontes executáveis, aprovação visual ou retirada de caminho anterior. Para reverter uma combinação recusar a folha e manter a última base compatível.
