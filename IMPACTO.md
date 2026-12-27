@@ -99,3 +99,7 @@ A demanda amplia a profundidade dos 180 IDs existentes. Origem em [pesquisa cont
 | cdn 683bd6f | A4.3 não permite converter um requisito ou variante em artefato oferecido. Nenhum novo recurso de entrega. |
 
 Não há alteração de API instalada, build, fonte de execução, publicação, protótipo ou pacote de distribuição. O escopo adicional é do titular dos controles. A comparação serve de requisito de comportamento independente. Não importar implementação, marca, licença ou limitação comercial da referência.
+
+**Resultado verificado em 27/12/2026 UTC** — a coleta 58441c0 e componentes 5405c3a sustentam as fichas essenciais 8e0ecdd, básicas 2962535 e avançadas 2582e10. Componentes a4b45f0 vincula o catálogo aos comparativos e aos doze relatos. A revisão 0ff0586 acrescenta casos extraídos de três notas de versão. Docs_site 0ee2b0e vincula documentação e versão às evidências. Não há alteração de contrato de execução nos outros consumidores.
+
+Na [reconciliação](https://github.com/Appmite/componentes/blob/dev/especificacoes/evidencias/README.md), as 180 fichas cobrem 1.005 vínculos de entrada em 807 combinações de fonte e ID. Conferir as 25.019 linhas pelos intervalos de origem e a preservação dos nomes, usos e testes do catálogo anterior. A quantidade inclui repetições, detalhes de partes e referência histórica. Não equivale a funcionalidades independentes. Verificação documental não fecha G3–G7. Permanecem pendentes testes de interação, custo, diferenças de versão e APIs não públicas, além da aprovação dos desenhos de conjunto antes da fase individual.
