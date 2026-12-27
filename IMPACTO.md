@@ -1,5 +1,7 @@
 # Registro de impacto · ciclo FT-041
 
+**Revisão vigente** — [11 issues, oito critérios assinalados, evidências por titular e condições de retorno](CICLO-03.md).
+
 Base de 26/12/2026. Escopo desta etapa limitado à organização, pesquisa, contratos e migração conservadora. As 15 issues estavam abertas no levantamento inicial. Consultar o [balanço posterior e os quatro encerramentos](CICLO-02.md). A tabela transfere a responsabilidade pelo trabalho, preserva a discussão e os critérios no endereço original. Os identificadores FT remetem à [memória canônica](https://github.com/Appmite/Appmite/blob/dev/.agents/continue.ia). Não renumerar o histórico.
 
 | Origem | Objeto | Titular ou vínculo | Evidência ainda necessária |

@@ -2,7 +2,7 @@
 
 Começar pelo [RCF global](RCF.md), consultar o [anexo de interoperabilidade](INTEROPERABILIDADE.md) e localizar os titulares na [matriz de impacto das 15 issues](IMPACTO.md). Essa ordem também vale para revisões iniciadas em outro subprojeto.
 
-O [balanço consolidado](CICLO-02.md) identifica os quatro encerramentos, as 11 pendências, as revisões dos sete repositórios e os critérios de retorno. Projetos, releases e provas de execução permanecem sob responsabilidade dos seus titulares.
+Consultar o [balanço das 11 issues em aberto](CICLO-03.md) e o [histórico dos quatro encerramentos](CICLO-02.md). Projetos, releases e provas de execução permanecem sob responsabilidade dos seus titulares.
 
 ## Autoria
 
