@@ -48,6 +48,8 @@ Os [oito contratos e suas provas](CONTRATOS.md) são obrigatórios. A [pesquisa 
 
 ## G5. UX, protótipo e adaptação
 
+O [protocolo de prototipação e adaptação](PROTOTIPACAO.md) integra G5. Consultar os trechos pertinentes ao tipo de superfície e à decisão em revisão.
+
 Inventariar funções, estados, fluxos, erros e limitações por público. Em Figma ou equivalente justificado, separar espaço de trabalho do consumidor, identificar versão, produto, tema, modo, fluxo e viewport. Registrar vínculo entre requisito, quadro, interação e teste. Priorizar hierarquia clara, consistência de ícones, legibilidade, ajuda sob demanda acessível por foco e toque, descoberta de ações condensadas e ausência de perda funcional.
 
 Primeiro demonstrar o conjunto completo em dois temas neutros visualmente distintos, cada um claro e escuro. Depois cobrir individualmente todas as combinações, variantes, estados e transições de cada componente nos quatro contextos. Paletas, tokens e opções centralizados em CSS permitem troca sem JS obrigatório. Registrar herança, sobrescrita, foco, iluminação, efeitos e redução de movimento. Antes da produção, corrigir divergências e obter aprovação formal explícita com versão, escopo, responsável e data. Mudança material reabre a validação afetada.
