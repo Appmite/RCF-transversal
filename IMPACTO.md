@@ -103,3 +103,19 @@ Não há alteração de API instalada, build, fonte de execução, publicação,
 **Resultado verificado em 27/12/2026 UTC** — a coleta 58441c0 e componentes 5405c3a sustentam as fichas essenciais 8e0ecdd, básicas 2962535 e avançadas 2582e10. Componentes a4b45f0 vincula o catálogo aos comparativos e aos doze relatos. A revisão 0ff0586 acrescenta casos extraídos de três notas de versão. Docs_site 0ee2b0e vincula documentação e versão às evidências. Não há alteração de contrato de execução nos outros consumidores.
 
 Na [reconciliação](https://github.com/Appmite/componentes/blob/dev/especificacoes/evidencias/README.md), as 180 fichas cobrem 1.005 vínculos de entrada em 807 combinações de fonte e ID. Conferir as 25.019 linhas pelos intervalos de origem e a preservação dos nomes, usos e testes do catálogo anterior. A quantidade inclui repetições, detalhes de partes e referência histórica. Não equivale a funcionalidades independentes. Verificação documental não fecha G3–G7. Permanecem pendentes testes de interação, custo, diferenças de versão e APIs não públicas, além da aprovação dos desenhos de conjunto antes da fase individual.
+
+## Revisão 06 · contratos comuns e portabilidade visual
+
+Revisão de [pesquisa](https://github.com/Appmite/RCF-transversal/issues/1), [temas](https://github.com/Appmite/RCF-transversal/issues/2), [adaptação](https://github.com/Appmite/RCF-transversal/issues/3), [formatos](https://github.com/Appmite/RCF-transversal/issues/6) e do requisito contínuo de [otimização](https://github.com/Appmite/RCF-transversal/issues/5). A consulta aos sete contratos distingue responsabilidade pela semântica, pela apresentação e pela seleção de arquivos.
+
+| Base dev | Titularidade e decisão de impacto |
+|---|---|
+| RCF-transversal a4bebab | G2–G6, C1, C2, C6, C7.1 e C8. Especificar e avaliar a fronteira comum de tema, escopo, modos e otimização. |
+| componentes 0ff0586 | C1.1 e C5. Identificar famílias aplicáveis e limites de reutilização nos 180 IDs. Preservar exceções por tipo, interação e parte. |
+| Appmite e654e67 | §§2, 5, 6 e 17. Delimitar a liberdade estrutural do tema nas regiões existentes e a precedência da FT-015, dependente da FT-013. |
+| docs_site 0ee2b0e | D4.3 e D4.4. Organizar percurso de autoria, inspeção e validação por terceiros sem duplicar os dicionários. |
+| cdn 683bd6f | A2 e A4. Provar seleção por modo, tema e composição com integridade das dependências e cache. |
+| site 68d5e1e | S4 distingue o que está previsto do que foi liberado. Exibir nível de personalização independente da categoria de uso e da disponibilidade. |
+| boothtml a9f0855 | B2 e B6. Aplicar as regras de prontidão à folha mínima e ao complemento de tema. Consumidor conserva escolha e preferência. |
+
+Não substituir o §15 histórico, nem instalar gerador, tema, pacote, registro global ou folha no produto. Uma coincidência lexical não unifica valores ou permite remover variantes. A decisão sobre emissão de cada artefato permanece sujeita a G6.
