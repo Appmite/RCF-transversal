@@ -1,6 +1,6 @@
 # Temas, modos e limites de personalização
 
-Contrato obrigatório de [G5](RCF.md), em conjunto com [C7.1 e C8](CONTRATOS.md) e [G6](OTIMIZACAO.md). Os nomes nesta norma designam funções de projeto. Não anunciam variáveis CSS, geradores ou pacotes existentes.
+Contrato obrigatório de [G5](RCF.md), em conjunto com [C7.1 e C8](CONTRATOS.md) e [G6](OTIMIZACAO.md). As funções desta norma recebem nomes, tipos, valores e escopos no [registro de variáveis CSS](VARIAVEIS.md). A existência de um nome normativo não comprova sua publicação.
 
 ## 1. Unidade de entrega
 
