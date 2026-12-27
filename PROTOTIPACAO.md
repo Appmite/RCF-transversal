@@ -49,3 +49,45 @@ O titular define o comportamento das subpartes por composição. Adotar herança
 ## Registro de evidência
 
 Para cada resultado conservar revisão de origem, ambiente, dimensão da janela e do recipiente, tema, modo, idioma, estímulo, expectativa, observação, risco e responsável. Separar observação de figura, simulação de transição e execução do produto. Registrar material ausente e recusar aprovação quando uma função, formato ou ação obrigatória não tiver evidência suficiente.
+
+## Escolha e combinação dos meios de prototipação
+
+Usar o meio mais simples capaz de responder à pergunta de projeto. É permitido empregar **Figma, imagens geradas, SVG e protótipo funcional em HTML com SCSS compilado em CSS**, separadamente quando bastarem à prova em questão ou em conjunto. Não se exige reproduzir a mesma peça em quatro ferramentas. O conjunto das evidências deve satisfazer a autoria, a cobertura e a interação exigidas acima. Uma imagem isolada nunca encerra a prototipação interativa.
+
+| Pergunta | Meio adequado | Evidência e limite |
+|---|---|---|
+| Qual direção visual vale explorar? | Imagens geradas ou esboço manual | Comparar hierarquia, clima, densidade e distinção das identidades com o mesmo conteúdo. Registrar origem, autorização de uso e restrições. Reconstruir partes e texto na fonte editável. Não extrair medidas, nomes de chaves, contraste aprovado ou comportamento de pixels gerados. |
+| Onde se localizam os 180 controles e como se distribuem no conjunto? | SVG editável, páginas e instâncias do Figma ou combinação | Vincular por ID a grupo ou quadro estável, região, variante, tema e modo. Exigir texto editável, leitura, retorno e identificação de alvos. Redimensionar um desenho não demonstra redistribuição do conteúdo. |
+| A pessoa encontra a ação e sabe voltar? | Fluxos no Figma ou autoria equivalente demonstrada, com percurso em navegador quando necessário | Percorrer origem, gatilho, ações na ordem, destino, interrupção e saída. Conferir o caminho em cada instância, estados temporários e retorno com dados preservados. Não deduzir teclado ou foco real de uma animação. |
+| A solução respeita o comportamento da plataforma? | Protótipo funcional isolado em HTML semântico e CSS produzido do SCSS | Medir fluxo, foco, teclado, toque, campos e envio, validação, adaptação contínua, cascata, temas e movimento no navegador. Declarar limites, mecanismos simulados e comportamento ausente. O resultado vale para a experiência ensaiada. |
+
+### Autoria, custo e correspondência
+
+1. Identificar a dúvida, o custo de errar, o meio, a prova observável e o motivo de combinar ou dispensar ferramentas. Se a dúvida envolver comportamento que o meio escolhido não reproduz, complementar antes do aceite. Quando houver dúvida essencial sobre o navegador, exigir a prova correspondente ou manter a decisão pendente.
+2. Usar Figma quando pertinente e disponível. Verificar por operação as permissões do arquivo, o plano, a cota da integração e, quando houver consumo, os créditos e o orçamento autorizados. Não presumir saldo pela conta, por acesso de leitura ou por uma limitação histórica. Não contratar plano, insistir em chamadas bloqueadas ou consumir créditos indisponíveis. Preservar as fontes existentes e prosseguir com os meios independentes. A falta de saldo para gerar imagens não impede por si só editar um arquivo.
+3. Escolher uma fonte editável de referência por decisão. A ficha e o RCF governam o comportamento exigido. O quadro aprovado rege o desenho. O ensaio mede o que ocorreu. Ligar as representações por revisão imutável e identificar o original de cada derivação. Aceitar autoria composta se a equipe demonstrar em conjunto as capacidades de edição, propagação, navegação, transferência e revisão exigidas acima e a vantagem técnica da alternativa. Exigir do segundo autor a reprodução do trajeto entre as fontes. Exportar uma imagem achatada e colá-la em um quadro não atende à exigência.
+4. Em divergência, registrar o resultado observado e o esperado, manter o último desenho aprovado, resolver com o titular e atualizar as referências afetadas. Não escolher silenciosamente a representação mais recente. A equivalência técnica não encerra sozinha um critério que nomeie explicitamente o Figma na [issue do layout](https://github.com/Appmite/Appmite/issues/2). Conservar esse item pendente até satisfazê-lo ou registrar decisão do responsável sobre a alternativa.
+
+### Fronteira do ensaio funcional
+
+- **Etapas 1–4.** Comparar opções, inventariar operações e observar o legado. Planejar hipóteses e resultados de recusa. Uma contraprova de pesquisa autorizada deve isolar uma dúvida técnica, sem antecipar a construção visual de cada controle.
+- **Etapa 5.** Trabalhar a composição geral. Uma maquete autorizada no navegador pode comparar reflow e distribuição do conjunto com conteúdo fictício. Preservar o primeiro aceite explícito como condição para detalhar cada componente, em qualquer ferramenta.
+- **Etapa 6.** Com o conjunto aprovado e autorização para escrever código experimental, reproduzir a tarefa real do componente em ambiente isolado. Começar com HTML e CSS sem script. Registrar fonte SCSS, versão de compilação e saída inspecionada. Onde a plataforma não cobrir a operação, separar simulação de implementação observada. Eventual coordenação por script exige justificativa G3 e escopo autorizado. Nenhum protótipo exige JS para a base nativa.
+- **Etapa 7.** Rever evidências e defeitos, repetir a prova corrigida, sincronizar desenho e especificação e obter o segundo aceite. Sem autorização para programar, restringir o trabalho a documentação e meios permitidos. Uma restrição de execução deixa a respectiva evidência pendente.
+- **Etapas 8–10.** Só aqui, após autorização de implementação, avaliar incorporação seletiva, homologar nos formatos reais e liberar pelo canal do titular. A revisão aprovada do protótipo permanece identificável independentemente da versão produzida.
+
+Manter o experimento em área própria do titular fora das entradas, importações, geração, distribuição, demonstrações públicas e dependências do produto. Verificar inclusive publicações automáticas da árvore inteira antes de gravar arquivos executáveis. Não usar dados pessoais, segredos, integrações de produção, envios reais ou temas adicionais versionados. Manter o experimento identificável como tal e impedir acesso público indevido. Se o isolamento não estiver demonstrado, não executar nesse destino.
+
+### Do defeito à reutilização
+
+Preservar para cada falha a revisão, a menor sequência reprodutível, entrada e ambiente, resultado esperado e observado, causa confirmada ou hipótese, alteração ensaiada, prova antes/depois e caso de regressão. Distinguir defeito da maquete, do desenho, do contrato e da plataforma. Se houver mudança de requisito, voltar à etapa 3 ou 4 e aplicar G1. Se a solução mudar o conjunto, reabrir o primeiro aceite. Repetir os casos afetados nos dois temas e modos, no controle isolado e na composição. Não fechar a falha de produto apenas por tê-la resolvido no protótipo.
+
+| Decisão na etapa 8 | Condição e registro |
+|---|---|
+| Aproveitar o aprendizado | Sempre transferir a regra válida, o caso adverso e o critério de regressão à ficha ou contrato do titular. Conservar também o motivo de descarte das tentativas rejeitadas. Essa atualização documental deve ocorrer assim que o problema for entendido. |
+| Reaproveitar um trecho de HTML ou SCSS | Identificar revisão, trecho, autoria, direitos, destino e responsável. Comparar com a solução mínima segundo os mesmos critérios. Exigir revisão de código, aderência à API e aos nomes públicos, semântica, isolamento, segurança, acesso, compatibilidade, custo e manutenção. Retirar dados simulados e dependências de ensaio. Integrar apenas o trecho aprovado na fonte mantida pelo titular, com testes. Não importar o laboratório nem copiar CSS compilado como segunda fonte. |
+| Refazer ou descartar | Havendo origem incerta, atalho de demonstração, acoplamento, custo excessivo, desvio arquitetural ou prova insuficiente, reter o caso e projetar outra solução. Não flexibilizar um requisito para aproveitar trabalho já gasto. |
+
+Registrar o vínculo entre defeito, correção ensaiada, teste e revisão futura de destino ou razão de descarte. Reproduzir a falha na referência pertinente, quando existir, e verificar sua ausência na candidata. Repetir G3, G4, G5 e G6 na implementação. A ausência de referência homologada exige o protocolo inaugural de G6. Retirar um trecho incorporado deve permitir voltar à composição anterior sem depender do experimento.
+
+**Fundamentação.** O [manual do GOV.UK](https://www.gov.uk/service-manual/design/making-prototypes) recomenda ajustar a fidelidade à pergunta e destaca o valor do código para interação realista e o risco de cópia direta. A [WAI](https://www.w3.org/WAI/test-evaluate/) orienta avaliação precoce e humana. A [documentação do Figma](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) distingue cotas de ferramentas e consumo de créditos. A seleção por risco e a revisão por trecho são decisões deste projeto.

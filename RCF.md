@@ -54,7 +54,7 @@ Os [oito contratos e suas provas](CONTRATOS.md) são obrigatórios. Incluem a fr
 
 O [contrato de temas e autoria externa](TEMAS.md) integra G5. Somente os dois temas padrão pertencem ao projeto. Cada tema adicional DEVE ser fornecido em arquivo independente e externo ao projeto, com seus dois modos. É vedada a inclusão de temas de terceiros em fontes, builds, pacotes, composições, demonstrações versionadas ou acervo distribuído do produto. A escolha e a hospedagem desses arquivos pertencem ao consumidor. A opção por tema não altera a API, o DOM ou a autoridade do componente.
 
-O [protocolo de prototipação e adaptação](PROTOTIPACAO.md) integra G5. Consultar os trechos pertinentes ao tipo de superfície e à decisão em revisão.
+O [protocolo de prototipação e adaptação](PROTOTIPACAO.md) integra G5. A [escolha dos meios](PROTOTIPACAO.md#escolha-e-combinação-dos-meios-de-prototipação) permite combinar Figma, imagens geradas, SVG e ensaio funcional HTML/SCSS. Exigir evidência adequada à decisão, autoria transferível e isolamento do código experimental. A adequação técnica de um meio não concede autorização de execução.
 
 Inventariar funções, estados, fluxos, erros e limitações por público. Em Figma ou equivalente justificado, separar espaço de trabalho do consumidor, identificar versão, produto, tema, modo, fluxo e viewport. Registrar vínculo entre requisito, quadro, interação e teste. Priorizar hierarquia clara, consistência de ícones, legibilidade, ajuda sob demanda acessível por foco e toque, descoberta de ações condensadas e ausência de perda funcional.
 

@@ -25,6 +25,10 @@ O ciclo compartilhado estabelece arquitetura, inventário e esboços de **todo**
 
 **Correspondência.** As etapas 1–4 cobrem o levantamento de [Appmite #3](https://github.com/Appmite/Appmite/issues/3). As etapas 5–6 desdobram a prototipação conforme [RCF #2](https://github.com/Appmite/RCF-transversal/issues/2). A etapa 7 reúne a revisão e a aprovação, mantendo decisões separadas. As etapas 8 e 9–10 correspondem respectivamente à implementação e à verificação, homologação e publicação. Um ensaio de pesquisa pode ocorrer cedo, desde que não inicie produção, não modifique a interface definitiva e respeite as autorizações vigentes. Uma operação sem superfície própria aponta para a aprovação do consumidor afetado ou justifica a inaplicabilidade visual. Continua obrigada à revisão dos próprios contratos.
 
+### Quando a prova exige código
+
+Aplicar a [seleção de meios de G5](PROTOTIPACAO.md#escolha-e-combinação-dos-meios-de-prototipação). Planejar a dúvida em 3–4, experimentar a composição geral em 5 e o controle individual em 6, respeitando as autorizações. Em 7 conferir também os defeitos, as contraprovas e o que permanece simulado. A incorporação de qualquer trecho do ensaio à fonte do produto pertence à etapa 8. O aceite visual e o direito de reutilizar código são decisões independentes. Em 9 repetir as provas na distribuição real.
+
 ## Registro mínimo sem duplicação
 
 Usar a issue, o RCF, a ficha, o desenho e a evidência do titular. Completar somente os campos ausentes. Usar referências imutáveis nas decisões de aprovação. O caminho deve funcionar do pedido à evidência e da evidência de volta ao pedido.

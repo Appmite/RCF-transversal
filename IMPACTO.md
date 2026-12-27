@@ -237,3 +237,7 @@ Base imutável antes da revisão. [Ordem aprovada como regra de trabalho](ENGENH
 | [componentes b2d150e](https://github.com/Appmite/componentes/tree/b2d150eea682fe5aa13db7f2670e5b1bf869a6fa) | C5.5. Decompor as tarefas do catálogo por operação, alternativa e resultado a verificar. Sem classificação de compatibilidade. |
 
 Os quatro consumidores conservam seus contratos. Reabrir a especialização afetada se a inspeção revelar incompatibilidade. A evidência de distribuição de um titular não comprova a de outro. Preservar o histórico e os casos anteriores.
+
+### Ampliação da revisão 10 · meios de prototipação
+
+Mesmas bases, acrescidas do registro fb3909f. Em resposta à consulta sobre Figma, imagens, SVG e HTML/SCSS, conferir [RCF #2](https://github.com/Appmite/RCF-transversal/issues/2) e [Appmite #2](https://github.com/Appmite/Appmite/issues/2). O titular de G5 decide a combinação de meios e a fronteira entre ensaio e produção. Appmite identifica os limites de autoria do estúdio e componentes vincula as provas às operações. Sem mudança no carregamento de boothtml, nas entradas da CDN, nas demonstrações de docs_site ou na oferta de site. Esses canais continuam sem receber código experimental. Uma alternativa de autoria requer prova de capacidade e registro das condições literais ainda pendentes nas issues. Preservar as duas aprovações.
