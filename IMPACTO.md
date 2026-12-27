@@ -224,7 +224,7 @@ As decisões documentais não corrigem a execução do gerador, não aprovam pro
 
 ## Revisão 10 · entrada nas provas de projeto
 
-Base imutável antes da revisão. [Ordem aprovada como regra de trabalho](ENGENHARIA.md) registrada em e35964c e [primeira ação da revisão 09](CICLO-09.md#ordem-concreta-dos-próximos-trabalhos). A consulta das 11 issues abertas não encontrou alteração dos corpos em relação à revisão 09. Escopo das etapas 3 e 4, sem aprovação de desenho, alteração executável ou entrega de versão.
+Base imutável antes da revisão. [Ordem de engenharia](ENGENHARIA.md) registrada em e35964c e [primeira ação da revisão 09](CICLO-09.md#ordem-concreta-dos-próximos-trabalhos). A consulta das 11 issues abertas não encontrou alteração dos corpos em relação à revisão 09. Escopo das etapas 3 e 4, sem aprovação de desenho, alteração executável ou entrega de versão.
 
 | Titular e base dev | Impacto direto ou indireto a conferir |
 |---|---|
@@ -241,3 +241,16 @@ Os quatro consumidores conservam seus contratos. Reabrir a especialização afet
 ### Ampliação da revisão 10 · meios de prototipação
 
 Mesmas bases, acrescidas do registro fb3909f. Em resposta à consulta sobre Figma, imagens, SVG e HTML/SCSS, conferir [RCF #2](https://github.com/Appmite/RCF-transversal/issues/2) e [Appmite #2](https://github.com/Appmite/Appmite/issues/2). O titular de G5 decide a combinação de meios e a fronteira entre ensaio e produção. Appmite identifica os limites de autoria do estúdio e componentes vincula as provas às operações. Sem mudança no carregamento de boothtml, nas entradas da CDN, nas demonstrações de docs_site ou na oferta de site. Esses canais continuam sem receber código experimental. Uma alternativa de autoria requer prova de capacidade e registro das condições literais ainda pendentes nas issues. Preservar as duas aprovações.
+
+### Resultado documental da revisão 10
+
+| Decisão e registro | O que foi conferido | O que impede avançar |
+|---|---|---|
+| RCF-transversal fb3909f e [46350c0](https://github.com/Appmite/RCF-transversal/blob/46350c05fcf81c18bc875171a004ee742e9eede9/PROTOTIPACAO.md#escolha-e-combinação-dos-meios-de-prototipação) | Dez etapas preservadas. A autoria combinada é admissível com evidência de capacidade e adequação. Distinguir correção aprendida, trecho candidato e código integrado. | Não há aprovação do conjunto nem autorização de programar. Não presumir disponibilidade de Figma, saldo ou equivalência da alternativa. |
+| Appmite e110be2 e [a920882](https://github.com/Appmite/Appmite/blob/a920882920f8d1b960d73c5006d86682703e4465/docs/revisao-estrutura-temas.md) | As 30 origens foram confrontadas com os canais identificados e sete pacotes de Boothtml. Quatro problemas de estrutura e o retorno por escopo têm contraprovas. [Estúdio](https://github.com/Appmite/Appmite/blob/a920882920f8d1b960d73c5006d86682703e4465/docs/prototipos/estudio/README.md#o-que-usar-na-próxima-revisão) com oito tipos de destino confirmados nos 12 recortes de erro. | Sem mapa distribuído identificável. Inventário npm privado indisponível. Preservar o legado. RCF local validado, verificação geral bloqueada pelo cabeçalho de archive.js em FT-009. |
+| Componentes [0bbf0ba](https://github.com/Appmite/componentes/blob/0bbf0bad7993ec712838cc23bee71a628c2beb26/OPERACOES.md) | 180 fichas vinculadas uma vez, 699 verificações de operação e 180 contraprovas. 2.097 combinações iniciais nos três formatos antes de expandir variantes e contratos. | Faltam provas no consumidor e validação de uso. Não há classificação G3. |
+| Boothtml, cdn, docs_site e site nas bases desta revisão | Os contratos B6, A4, D4 e S4 já separam entrega, disponibilidade, demonstração e oferta. A publicação de Pages pela raiz de Boothtml reforça o risco de colocar experimentos em área distribuída. | Nenhum canal recebe material de protótipo. Sem mudança local nesses quatro repositórios. Manter pendentes os testes de integração e reversão. |
+
+**Próxima decisão.** Na etapa 4, fechar por percurso as combinações aplicáveis e as perdas previstas por formato com base nas fichas. Vincular a cada tarefa a evidência de autoria e o meio de prova apropriado. Para o conjunto, começar pela correção de formulário, confirmar os 25 candidatos e localizar os outros 155 em quatro contextos. Comprovar a transferência e a edição compartilhada. Submeter a revisão completa ao responsável. Sem esse aceite, não detalhar controles isoladamente. As 11 issues permanecem abertas.
+
+Revisão de estrutura e rastreabilidade com 38 FTs sem ciclo, 180 IDs, 115 chaves, 1.005 associações de origem e 25.019 observações preservadas. As 416 comparações de contraste positivas, as 16 negativas e as quatro verificações adicionais da trilha mantêm os resultados anteriores. Esses números não representam testes de produto.

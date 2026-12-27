@@ -20,6 +20,8 @@ Decisões vigentes de [Engenharia](ENGENHARIA.md). As [medições da revisão an
 
 ## Ordem concreta dos próximos trabalhos
 
+A [revisão 10](IMPACTO.md#resultado-documental-da-revisão-10) registra a execução documental do primeiro passo, os limites da inspeção histórica e as provas pendentes. A sequência abaixo permanece como referência.
+
 1. **Concluir a revisão de projeto.** Priorizar as hipóteses de maior propagação. Conferir autoria e reversão dos temas, o contrato de estrutura e as operações por formato. Confrontar o [mapa das 30 origens legadas](https://github.com/Appmite/Appmite/blob/79da0eb98e61e0bb9b48d0a8118634376c353177/docs/contrato-migracao-temas.md) com cada artefato histórico efetivamente entregue. Não presumir equivalência pela grafia. Manter congeladas as fontes funcionais enquanto a tarefa for documental.
 2. **Preparar a primeira revisão visual.** A [pauta por percurso](https://github.com/Appmite/componentes/blob/dev/COBERTURA-CONJUNTO.md) distribui 180 IDs. Há 25 correspondências candidatas e 155 sem associação nessa triagem. Vincular cada item à variante representativa em ambos os temas e modos, completar as lacunas e verificar a alternativa de autoria. Registrar observações e pedir decisão sobre uma revisão específica somente quando completa.
 3. **Após o primeiro aceite**, detalhar os controles e suas composições, incluindo as especialidades e equivalentes de referência comercial. Rever o RCF ao descobrir incompatibilidades. Realizar a avaliação de uso e corrigir antes do segundo aceite. Não converter aprovação visual em ordem de trabalho.

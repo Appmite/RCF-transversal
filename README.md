@@ -6,6 +6,8 @@ Consultar a [revisão das 11 issues e das migrações](CICLO-04.md), o [catálog
 
 Para planejar a próxima entrega, consultar a [ordem de engenharia](ENGENHARIA.md), o [estudo da revisão 09](ESTUDO-09.md), as [decisões por issue](CICLO-09.md) e a [triagem dos esboços](https://github.com/Appmite/componentes/blob/dev/COBERTURA-CONJUNTO.md).
 
+Na [revisão 10](IMPACTO.md#resultado-documental-da-revisão-10), consultar a [escolha dos meios de prototipação](PROTOTIPACAO.md#escolha-e-combinação-dos-meios-de-prototipação), as [operações dos 180 componentes](https://github.com/Appmite/componentes/blob/dev/OPERACOES.md) e a [conferência do legado](https://github.com/Appmite/Appmite/blob/dev/docs/revisao-estrutura-temas.md).
+
 ## Autoria
 
 JeanCarloEM
