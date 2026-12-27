@@ -119,3 +119,17 @@ Revisão de [pesquisa](https://github.com/Appmite/RCF-transversal/issues/1), [te
 | boothtml a9f0855 | B2 e B6. Aplicar as regras de prontidão à folha mínima e ao complemento de tema. Consumidor conserva escolha e preferência. |
 
 Não substituir o §15 histórico, nem instalar gerador, tema, pacote, registro global ou folha no produto. Uma coincidência lexical não unifica valores ou permite remover variantes. A decisão sobre emissão de cada artefato permanece sujeita a G6.
+
+### Resultado documental da revisão 06
+
+| Titular e revisão | Evidência e encaminhamento |
+|---|---|
+| RCF-transversal 4d48729 e 25a61a2 | [Norma e pesquisa](TEMAS.md) e [ensaio de custos](MEDICOES-TEMAS.md). Dois padrões com dois modos. Cada tema adicional permanece em arquivo externo próprio. |
+| componentes a26c643 | [Contratos](https://github.com/Appmite/componentes/blob/dev/REUTILIZACAO.md) e [matriz](https://github.com/Appmite/componentes/blob/dev/MATRIZ-REUSO.md). Conferidos 180 IDs, nomes, destinos, 18 comportamentos, 13 famílias e contagens. Dezenove itens sem núcleo comportamental adicional previsto. Preservados os 1.005 vínculos e 25.019 observações. |
+| Appmite a0e08b6 | [§5.3 e §17](https://github.com/Appmite/Appmite/blob/dev/RCF.md). Regiões de composição e limites de FT-013/015. Corrigida a duplicidade de numeração em §17.1. Verificação de RCF passou. Verificação geral ainda bloqueada pelo cabeçalho de archive.js em FT-009. |
+| docs_site 7a2c422 | [Guia do autor](https://github.com/Appmite/docs_site/blob/dev/AUTORIA-TEMAS.md). Dezesseis comparações de cor nos desenhos e dois contraexemplos. |
+| site 90a1c58 | [S4.4](https://github.com/Appmite/site/blob/dev/RCF.md) separa oferta, uso e nível de personalização. |
+| cdn 149e5cb | [A4.4](https://github.com/Appmite/cdn/blob/dev/RCF.md) mantém as folhas de terceiros fora da publicação. |
+| boothtml bfa1e22 | [B6.3](https://github.com/Appmite/boothtml/blob/dev/RCF.md) distingue disponibilidade da base e ativação externa opcional. |
+
+Concluir a especificação comum não implica implementar ou aprovar os controles. O ensaio de seletores sintéticos orienta a escolha de granularidade. Não substitui as provas G3–G6 por artefato. Continuam pendentes a confirmação dos desenhos, a prova de equivalência, o custo no alvo real e a compatibilidade por versão. Nenhuma folha adicional, código de produto ou pacote foi incorporado.
