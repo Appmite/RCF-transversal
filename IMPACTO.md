@@ -83,3 +83,19 @@ A instalação ou atualização da governança de [Axiotrel](https://github.com/
 Em Appmite, 0a5d123 concluiu a transferência dos recortes e 9769ab2 revisou os nomes dos links de conjunto. O corte da fachada antiga, a alteração do gerador de temas, a mudança de URLs e a publicação continuam impedidos pelas provas de autonomia e aceitação ainda ausentes.
 
 A [análise conjunta e os estudos de caso](CICLO-04.md) documentam as onze decisões. Após o contrato global e656a1e, Appmite 9283cfe especializa composição e diagnóstico. Componentes 685714c e 9e88805 separam responsabilidade de campo e formulário e estabelecem o catálogo. Site 6030b77 e 68d5e1e, docs_site 6a90ce7 e d59ffb8, cdn 16079d3 e 683bd6f diferenciam prioridade de uso, versão, exemplo e entrega seletiva. O Boothtml permanece alheio à taxonomia de produto. B6 continua a autorizar apenas recursos explicitamente contratados, independentemente da categoria de um controle.
+
+## Revisão 05 · requisitos dos 180 controles
+
+A demanda amplia a profundidade dos 180 IDs existentes. Origem em [pesquisa contínua](https://github.com/Appmite/RCF-transversal/issues/1), [quatro contextos](https://github.com/Appmite/RCF-transversal/issues/2), [responsividade](https://github.com/Appmite/RCF-transversal/issues/3), [formatos](https://github.com/Appmite/RCF-transversal/issues/6) e [titularidade](https://github.com/Appmite/Appmite/issues/6). A classificação comercial de uma referência não cria restrição de acesso no projeto.
+
+| Base de leitura dev | Aplicação de G1 |
+|---|---|
+| RCF-transversal d6dc743 | G3–G7 e C1–C8 já cobrem os contratos comuns. Registrar a coleta adicional e vincular os resultados ao inventário. |
+| componentes 9e88805 | C1.1 recebe requisitos, diferenças entre fornecedores, riscos e casos de aceite por ID. Preservar as categorias, os aliases e as provas do legado. |
+| Appmite e654e67 | §§2, 16 e 17 regem as regiões e o agrupamento. Não transferir estados dos controles ao layout. Usar as mesmas referências E001 e E003. |
+| boothtml a9f0855 | B6 coordena recursos e prontidão. Não assumir filtragem, envio, reprodução ou recuperação de dados dos componentes. |
+| docs_site d59ffb8 | D4.3 já requer referência por ID, disponibilidade e formato. Vincular a ficha e sua evidência, sem duplicá-la. |
+| site 68d5e1e | S4.3 distingue quantidade planejada de publicada. Nenhuma ficha habilita anúncio de entrega. |
+| cdn 683bd6f | A4.3 não permite converter um requisito ou variante em artefato oferecido. Nenhum novo recurso de entrega. |
+
+Não há alteração de API instalada, build, fonte de execução, publicação, protótipo ou pacote de distribuição. O escopo adicional é do titular dos controles. A comparação serve de requisito de comportamento independente. Não importar implementação, marca, licença ou limitação comercial da referência.
