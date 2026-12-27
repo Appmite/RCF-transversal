@@ -2,7 +2,7 @@
 
 Começar pelo [RCF global](RCF.md), consultar o [anexo de interoperabilidade](INTEROPERABILIDADE.md) e localizar os titulares na [matriz de impacto das 15 issues](IMPACTO.md). Essa ordem também vale para revisões iniciadas em outro subprojeto.
 
-Consultar o [balanço das 11 issues em aberto](CICLO-03.md) e o [histórico dos quatro encerramentos](CICLO-02.md). Projetos, releases e provas de execução permanecem sob responsabilidade dos seus titulares.
+Consultar a [revisão das 11 issues e das migrações](CICLO-04.md), o [catálogo de 180 componentes](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md), o [balanço anterior](CICLO-03.md) e o [histórico dos quatro encerramentos](CICLO-02.md). Projetos, releases e provas de execução permanecem sob responsabilidade dos seus titulares.
 
 ## Autoria
 

@@ -1,5 +1,7 @@
 # Inventário de capacidades e limites de comparação
 
+A [reconciliação por fornecedor](https://github.com/Appmite/componentes/blob/dev/ORIGENS.md) amplia o índice histórico abaixo e vincula nomes de origem aos [180 componentes de destino](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md). Verificar a categoria de uso no titular e a classificação de entrega em G3.
+
 Ciclo de 26/12/2026 de [#1](https://github.com/Appmite/RCF-transversal/issues/1) e [Appmite #4](https://github.com/Appmite/Appmite/issues/4). Usar junto do [acervo com versões e hashes](ACERVO.md), da [análise de comportamento](PESQUISA.md) e de [C1 a C8](CONTRATOS.md). As listas abaixo são índices de artefatos publicados. Uma entrada pode ser um utilitário, gancho ou subparte. Não somar entradas como se fossem controles independentes.
 
 ## Reconciliação de catálogo e pacote

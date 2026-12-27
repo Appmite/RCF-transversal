@@ -81,3 +81,5 @@ A instalação ou atualização da governança de [Axiotrel](https://github.com/
 | cdn 847b547 | Verificar folhas simultâneas e origem dos assets. Não incorporar tema de documento, material de autoria nem coleta de erros do produto. |
 
 Em Appmite, 0a5d123 concluiu a transferência dos recortes e 9769ab2 revisou os nomes dos links de conjunto. O corte da fachada antiga, a alteração do gerador de temas, a mudança de URLs e a publicação continuam impedidos pelas provas de autonomia e aceitação ainda ausentes.
+
+A [análise conjunta e os estudos de caso](CICLO-04.md) documentam as onze decisões. Após o contrato global e656a1e, Appmite 9283cfe especializa composição e diagnóstico. Componentes 685714c e 9e88805 separam responsabilidade de campo e formulário e estabelecem o catálogo. Site 6030b77 e 68d5e1e, docs_site 6a90ce7 e d59ffb8, cdn 16079d3 e 683bd6f diferenciam prioridade de uso, versão, exemplo e entrega seletiva. O Boothtml permanece alheio à taxonomia de produto. B6 continua a autorizar apenas recursos explicitamente contratados, independentemente da categoria de um controle.
