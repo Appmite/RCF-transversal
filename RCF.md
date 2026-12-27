@@ -4,6 +4,8 @@ Edição G1–G8 · ciclo de 26/12/2026 · AppmiteUI
 
 ## G1. Precedência e revisão coordenada
 
+Aplicar a [ordem de engenharia e os critérios de passagem](ENGENHARIA.md) desde o levantamento até a reversão. A [revisão 09](CICLO-09.md) liga as decisões compartilhadas aos titulares e impedimentos. Não confundir avanço documental, aprovação do produto e autorização operacional.
+
 Este é o RCF superior da organização. Toda regra aqui é vinculante no domínio aplicável. Cada subprojeto DEVE manter RCF especializado e declarar dependência explícita deste documento, leitura, consulta e cumprimento obrigatórios. Especialização acrescenta restrições locais compatíveis. É vedado duplicar, contornar ou enfraquecer o contrato global. Governança operacional pertence a AGENTS e suas extensões. Uma exigência de produto não concede autorização operacional.
 
 1. Antes de qualquer mudança, inclusive local, fixar as revisões de origem e comparar a proposta com o global, os seis RCFs e seus consumidores diretos e indiretos. Registrar o conjunto na [matriz de impacto](IMPACTO.md), com autor da responsabilidade, requisito de origem, dependências e motivo das exclusões.
@@ -31,6 +33,8 @@ Cada subprojeto DEVE assegurar, para suas superfícies de UI e as que distribuir
 
 Sem ensaio, não atribuir classe nem publicar alegação de suporte. Status de validação pendente não é quarta classe. Uma exceção declarada não extingue a meta de compatibilidade integral.
 
+Fixar o inventário completo de operações antes do ensaio. Manter por função, versão, perfil e ambiente o resultado esperado, ação realizada sem JS, efeito obtido, perda, alternativa, impacto e evidência. Para a classificação agregada exigir todos os resultados prometidos em todo o escopo declarado. Se houver perda comprovada e ao menos um percurso útil e acessível demonstrado, declarar parcial. Se nenhum percurso útil sobreviver após o ensaio completo, declarar incompatível. Caso não examinado ou resultado inconclusivo bloqueia a classificação agregada. Não reduzir o denominador após observar uma falha, equiparar alternativa manual a automação, nem contar a integração opcional como funcionalidade do HTML isolado. Aplicar a mesma distinção à documentação, exemplos e catálogo do canal.
+
 ## G4. Contrato mínimo por componente
 
 Os [oito contratos e suas provas](CONTRATOS.md) são obrigatórios. Incluem a fronteira do diagnóstico técnico em C1.1, a recuperação de erro em C5.1 e a identidade visual por escopo em C7.1. A [pesquisa comparativa](PESQUISA.md) fundamenta as decisões e delimita o que foi observado.
@@ -55,6 +59,8 @@ O [protocolo de prototipação e adaptação](PROTOTIPACAO.md) integra G5. Consu
 Inventariar funções, estados, fluxos, erros e limitações por público. Em Figma ou equivalente justificado, separar espaço de trabalho do consumidor, identificar versão, produto, tema, modo, fluxo e viewport. Registrar vínculo entre requisito, quadro, interação e teste. Priorizar hierarquia clara, consistência de ícones, legibilidade, ajuda sob demanda acessível por foco e toque, descoberta de ações condensadas e ausência de perda funcional.
 
 Primeiro demonstrar o conjunto completo em dois temas neutros visualmente distintos, cada um claro e escuro. Depois cobrir individualmente todas as combinações, variantes, estados e transições de cada componente nos quatro contextos. Paletas, tokens e opções centralizados em CSS permitem troca sem JS obrigatório. Registrar herança, sobrescrita, foco, iluminação, efeitos e redução de movimento. Antes da produção, corrigir divergências e obter aprovação formal explícita com versão, escopo, responsável e data. Mudança material reabre a validação afetada.
+
+São duas decisões explícitas e registradas. O aceite do conjunto completo autoriza o detalhamento visual individual no escopo permitido. O aceite da revisão integral dos protótipos e suas composições é requisito para a implementação correspondente. Uma matriz textual de propriedades pode anteceder o desenho. A aprovação da revisão visual não classifica suporte G3 nem atesta desempenho G6. O [protocolo](PROTOTIPACAO.md) especifica as provas de cada fase.
 
 Verificar mobile, tablet e desktop em ambas as orientações, larguras intermediárias e extremos, 320/480/768/1024 CSS px, contêiner estreito em janela ampla, texto a 200%, zoom a 400%, conteúdos multilíngues, toque e teclado. Usar unidades relativas e limites intrínsecos. Justificar medidas absolutas. Reprovar corte, deformação, colisão, foco encoberto, rolagem acidental ou função inacessível. Isolar e justificar superfícies genuinamente bidimensionais.
 

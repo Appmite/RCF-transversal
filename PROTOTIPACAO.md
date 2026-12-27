@@ -15,6 +15,12 @@ Partir de G1 e G5. Consultar a seção correspondente quando o trabalho criar ou
 
 ## Organização e sequência
 
+Aplicar as etapas 4 a 7 de [Engenharia](ENGENHARIA.md). Identificar cada vínculo de conjunto por titular, ID, tarefa, variante, revisão de autoria, quadro ou anotação de fluxo, base, modo e resultado. Um quadro pode representar vários vínculos. Conferir individualmente os destinos nos quatro contextos. Verificar também o caminho inverso, de cada parte desenhada à obrigação que a justifica. Elementos assistivos sem decoração exigem anotações de leitura, anúncio e destino de foco na composição.
+
+No conjunto, validar coesão e presença de todas as tarefas e IDs. No detalhe, declarar os domínios de cada opção e enumerar combinações admitidas e transições pertinentes. Para domínio contínuo, descrever intervalos de comportamento e verificar extremos, limite exato, valores vizinhos, interior, ausência e inválidos. Combinações discretas válidas conservam cobertura integral. Registrar exclusão somente com restrição rastreável. Uma mudança de papel, layout, ordem, orientação, localidade ou fonte de verdade exige rever as equivalências alegadas.
+
+Em cada passagem, distinguir avaliação de figura, simulação, observação com participantes e prova em execução. Em desenho, registrar o comportamento assistivo esperado. Não marcar como observada a interação que a ferramenta não reproduz. Validar a alternativa de autoria antes de aceitá-la. Uma limitação do plano comercial não torna o formato exportado automaticamente equivalente.
+
 Separar o arquivo de trabalho do consumidor. Reservar páginas para índice e revisão, fundamentos, conjunto, componentes por titular e percursos de validação. Nomear o quadro por produto, revisão, tema, modo, tamanho, região e estado. Ligar origem, destino, ação de retorno e referência da regra. Registrar as interações de teclado, toque e leitor de tela em anotações próprias. Preservar a versão revisada ao abrir uma candidata.
 
 1. Antes de desenhar, listar por titular os estados iniciais e finais, permissões, operações, sobreposições, falhas, retorno, vazios e trabalho de fundo. Associar cada caso ao contrato e à pessoa que precisa executar a tarefa.

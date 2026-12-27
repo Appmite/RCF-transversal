@@ -4,6 +4,8 @@ Começar pelo [RCF global](RCF.md), consultar o [anexo de interoperabilidade](IN
 
 Consultar a [revisão das 11 issues e das migrações](CICLO-04.md), o [catálogo de 180 componentes](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md), o [balanço anterior](CICLO-03.md) e o [histórico dos quatro encerramentos](CICLO-02.md). Projetos, releases e provas de execução permanecem sob responsabilidade dos seus titulares.
 
+Para planejar a próxima entrega, consultar a [ordem de engenharia](ENGENHARIA.md), o [estudo da revisão 09](ESTUDO-09.md), as [decisões por issue](CICLO-09.md) e a [triagem dos esboços](https://github.com/Appmite/componentes/blob/dev/COBERTURA-CONJUNTO.md).
+
 ## Autoria
 
 JeanCarloEM
