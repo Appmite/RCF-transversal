@@ -1,5 +1,7 @@
 # Variáveis CSS · auditoria de regras e prontidão competitiva
 
+Registro histórico da revisão 08. Para a decisão vigente sobre raiz, isolamento, referência inicial, ordem de engenharia e alternativas sem script, consultar a [revisão 09](CICLO-09.md). O diagnóstico de fonte permanece até correção e nova evidência.
+
 Revisão 08 de [impacto](IMPACTO.md). Escopo de planejamento. [Registro avaliado](VARIAVEIS.md) e [matriz de 180 IDs](https://github.com/Appmite/componentes/blob/dev/VARIAVEIS.md). Os fatos sobre a fonte referem-se a Appmite a0e08b6. As conclusões sobre o produto são decisões de projeto, não alegações de execução, aprovação dos temas ou superioridade comercial.
 
 ## Parecer

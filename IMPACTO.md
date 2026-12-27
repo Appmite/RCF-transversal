@@ -205,3 +205,19 @@ Consulta integral das bases de [issues](CICLO-04.md) preservadas, reconferidas n
 | site 90a1c58 | S4.4. Publicar cobertura com denominador, limites e retirada coordenada de alegação sem sustentação. |
 
 Aplicar G1 em todos os titulares e validar referências, integridade dos catálogos, dependências, exemplos e revisões. Preservar o último conjunto aceito se uma dependência falhar. A decisão normativa não substitui a autorização de mudar software nem o aceite de uma issue.
+
+### Resultado documental da revisão 09
+
+| Titular e revisão | Decisão e evidência |
+|---|---|
+| RCF-transversal db3373f, e35964c e fechamento desta revisão | [Dez etapas](ENGENHARIA.md), [estudo de alternativas](ESTUDO-09.md), [encaminhamento das 11 issues](CICLO-09.md), teste de suporte G3, duas aprovações G5, custo inaugural G6 e resolução de escopo e falha. |
+| Appmite 22987a9 e 79da0eb | [Mapa](https://github.com/Appmite/Appmite/blob/79da0eb98e61e0bb9b48d0a8118634376c353177/docs/contrato-migracao-temas.md) dos 13 nomes da fonte e 17 cores legadas. Alinhada precedência FT-041 → FT-040. Os 38 registros de FT formam grafo sem ciclos. Estado e projeção gerada sincronizados. |
+| componentes b2d150e | [Pauta](https://github.com/Appmite/componentes/blob/b2d150eea682fe5aa13db7f2670e5b1bf869a6fa/COBERTURA-CONJUNTO.md) com 180 IDs únicos em 14 percursos. Vinte e cinco candidatos e 155 sem associação na triagem. Presença estrutural de 24 cenas nos quatro contextos e três tamanhos. |
+| boothtml dcd1640 | [B6.4](https://github.com/Appmite/boothtml/blob/dcd16403279c8f27ca3a908576f3cf03bffa07e6/RCF.md) define recusa e recuperação nas estratégias progressiva e integral. |
+| cdn 3dcd1b9 | [A4.5](https://github.com/Appmite/cdn/blob/3dcd1b9b9e7aed36486cb90b3683bdb41319eb45/RCF.md) relaciona entrada, estrutura e versão ao retorno íntegro. |
+| docs_site f1e7ab6 | [D4.6](https://github.com/Appmite/docs_site/blob/f1e7ab6ef1b438c664b0ca2de7280e8ef590eb38/RCF.md) vincula tarefa, alternativa, efeito observado e versão. |
+| site 6742019 | [S4.5](https://github.com/Appmite/site/blob/6742019bd76e52c5ae4038555ea1cf551c9d7c8a/RCF.md) preserva o denominador e condiciona a oferta à prova no destino. |
+
+Revalidados os vínculos das 180 fichas, 115 nomes CSS, nove recortes de custo, quatro bases de desenho por tema e modo, 416 comparações positivas, 16 contatos negativos e as delimitações de trilha. Inspeção de oito pacotes do acervo sem execução. Verificação de RCF local passou. O verificador geral de Appmite permanece bloqueado pelo cabeçalho de archive.js em FT-009. As alterações locais preexistentes de boothtml ficam fora desta entrega.
+
+As decisões documentais não corrigem a execução do gerador, não aprovam protótipos nem encerram issues. Manter a etapa individual condicionada ao aceite do conjunto. Faltam evidências de uso, aprovação visual, homologação funcional e comparação dos artefatos reais. Sem alteração de produto.
