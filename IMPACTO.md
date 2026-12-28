@@ -262,3 +262,11 @@ Pedido do titular após aprovação da opção 01. Base global 00622be, G1/G5 e 
 A marca pertence à apresentação do site. Appmite b1dd5b0, componentes 0bbf0ba e boothtml dcd1640 mantêm suas demonstrações e a liberdade visual dos consumidores. docs_site f1e7ab6 recebe o manual Nexo 1.0.0 e cdn 3dcd1b9 recebe imagens imutáveis da mesma versão. O site consome revisões fixas de ambos sem promover o domínio da CDN. Os cinco links editoriais responderam HTTP 200 sem sessão. Nenhuma versão instalável, contrato de produto ou configuração DNS muda. A implantação editorial não encerra a FT-035.
 
 Evidência de entrega — [site 25bf2aa](https://github.com/Appmite/site/commit/25bf2aa), [imagens 596bc9b](https://github.com/Appmite/cdn/commit/596bc9b) e [manual 2fa08ce](https://github.com/Appmite/docs_site/commit/2fa08ce). A [implantação](https://github.com/Appmite/site/actions/runs/52314891800) foi conferida por HTTPS, incluindo o ZIP com 212 arquivos gráficos verificados, PDF, favicons e destinos dos metadados. A página local foi testada de 320 a 1360 px com teclado e JavaScript desativado. A atualização do fluxo em 86c6030 preserva o conteúdo.
+
+## Élitro · identidade 2.0.0
+
+Por decisão do titular, a opção 03 substitui Nexo na apresentação pública. Base global e26321e, G1 e G5. O site 86c6030 mantém as rotas de 1.0.0 e passa a apontar os metadados, ícones e a apresentação para Élitro. A distribuição cdn 596bc9b recebe um lote independente. O portal docs_site 2fa08ce mantém ambos os manuais. A página e o kit de 1.0.0 servem de referência para conferir a preservação da entrega.
+
+O escopo editorial de S1–S4 mantém a separação de responsabilidades A1–A3 e D1. Appmite b1dd5b0, componentes 0bbf0ba e boothtml dcd1640 não consomem a marca institucional como requisito da biblioteca. Permanecem intactos, assim como os endereços de publicação e os contratos de produto.
+
+A [publicação 52317140719](https://github.com/Appmite/site/actions/runs/52317140719) reuniu site 7b726dd, cdn 1fbdaa4 e docs_site 57902fa. A verificação pública conferiu os dois manuais, os 424 arquivos gráficos pelos manifestos, os ícones e as imagens citadas nos metadados. O ZIP histórico permaneceu byte a byte igual à cópia anterior. A seção de histórico abriu por teclado nas cinco larguras testadas de 320 a 1360 px.
