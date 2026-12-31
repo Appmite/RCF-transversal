@@ -270,3 +270,19 @@ Por decisão do titular, a opção 03 substitui Nexo na apresentação pública.
 O escopo editorial de S1–S4 mantém a separação de responsabilidades A1–A3 e D1. Appmite b1dd5b0, componentes 0bbf0ba e boothtml dcd1640 não consomem a marca institucional como requisito da biblioteca. Permanecem intactos, assim como os endereços de publicação e os contratos de produto.
 
 A [publicação 52317140719](https://github.com/Appmite/site/actions/runs/52317140719) reuniu site 7b726dd, cdn 1fbdaa4 e docs_site 57902fa. A verificação pública conferiu os dois manuais, os 424 arquivos gráficos pelos manifestos, os ícones e as imagens citadas nos metadados. O ZIP histórico permaneceu byte a byte igual à cópia anterior. A seção de histórico abriu por teclado nas cinco larguras testadas de 320 a 1360 px.
+
+## Revisão 11 · especificações e esboços de conjunto
+
+31/12/2026. G1, G3–G6 e G8. Onze issues abertas consultadas. Origem direta em [RCF #2](https://github.com/Appmite/RCF-transversal/issues/2), [#3](https://github.com/Appmite/RCF-transversal/issues/3), [#6](https://github.com/Appmite/RCF-transversal/issues/6) e [Appmite #2](https://github.com/Appmite/Appmite/issues/2). Aplicar [Engenharia](ENGENHARIA.md) em duas entregas ordenadas. Primeiro fixar as decisões por ID e os limites das operações. Depois produzir os esboços gerais e conferir os quatro contextos, sem detalhar controles isoladamente ou alterar software.
+
+| Base dev | Responsabilidade e limite |
+|---|---|
+| [RCF-transversal 2e508b7](https://github.com/Appmite/RCF-transversal/tree/2e508b7b54fc7f5312ea31a81203631971b9b595) | Sequência, protocolo de autoria, contratos e registro de cores permanecem vigentes. Registrar evidência e limites nesta matriz. |
+| [componentes 0bbf0ba](https://github.com/Appmite/componentes/tree/0bbf0bad7993ec712838cc23bee71a628c2beb26) | C1 e C5.5. Titular das 180 decisões, percursos e desenhos editáveis. Preservar fichas, fontes, fronteiras e denominadores anteriores. |
+| [boothtml dcd1640](https://github.com/Appmite/boothtml/tree/dcd16403279c8f27ca3a908576f3cf03bffa07e6) | B6. Distinguir espera, falha e retorno. Não incluir experimentos na raiz publicada. |
+| [site 7b726dd](https://github.com/Appmite/site/tree/7b726dd7679856dbfd55cd2addd65c9590d076ad) | S4. Nenhuma oferta. Manter Élitro na apresentação institucional, sem imposição à biblioteca. |
+| [cdn 1fbdaa4](https://github.com/Appmite/cdn/tree/1fbdaa46e364067c4ea3a98fb35897d39dbf1b2e) | A4.5. Sem pacote ou publicação de esboços no canal. |
+| [docs_site 57902fa](https://github.com/Appmite/docs_site/tree/57902fa6e98b6d8a0d3986208c22115b381938f6) | D4.6. Resultados esperados de projeto não são demonstrações homologadas. |
+| [Appmite 2f23422](https://github.com/Appmite/Appmite/tree/2f23422323cfcbb85e53ddc95810e68142cd9844) | §§16–17. Conferir composição e vínculos candidatos no estúdio. Preservar a origem do layout, os controles recebidos e a árvore local. |
+
+Os consumidores mantêm seus RCFs e entregas. Reabrir a fronteira afetada se uma contraprova exigir mudança de contrato. Nenhum resultado documental concede aceite ou classe G3.
