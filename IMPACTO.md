@@ -286,3 +286,20 @@ A [publicação 52317140719](https://github.com/Appmite/site/actions/runs/523171
 | [Appmite 2f23422](https://github.com/Appmite/Appmite/tree/2f23422323cfcbb85e53ddc95810e68142cd9844) | §§16–17. Conferir composição e vínculos candidatos no estúdio. Preservar a origem do layout, os controles recebidos e a árvore local. |
 
 Os consumidores mantêm seus RCFs e entregas. Reabrir a fronteira afetada se uma contraprova exigir mudança de contrato. Nenhum resultado documental concede aceite ou classe G3.
+
+### Referências de uso adicionadas na revisão 11
+
+Após a base de decisões 0084ed2, o titular de componentes examina livra.me e lucrodebordo por solicitação do produto. Revisar os limites de composição, ajuda e escolha com ícones antes do desenho. Não transferir marcas, código, arquivos, conteúdo financeiro ou dependências desses projetos à organização. Permanecem as sete bases acima e as mesmas fronteiras de distribuição.
+
+### Resultado da revisão 11
+
+| Ordem | Resultado sob responsabilidade de componentes | Limite |
+|---|---|---|
+| 1 · Especificação | [0084ed2](https://github.com/Appmite/componentes/blob/0084ed2cb021d907acf6ec04c08ba3f37c57836f/DECISOES.md) liga 180 fichas a decisões de limite e às 699 operações em H, J e F. Conferidos identidade, ordem dos verbos e conjunto de IDs. | 361 rotas N, 100 P, 134 D e 104 X são hipóteses de ensaio. Não classificam compatibilidade. |
+| 2 · Composição | [b6addae](https://github.com/Appmite/componentes/blob/b6addae5cd1ab199728f8f7947d0326a53ff3f38/CAMPOS-COMPOSTOS.md) distingue explicar, calcular, selecionar e confirmar. Estudo das duas referências locais, sem copiar ativos ou transportar regras financeiras. | Medir recuperação, largura e uso com pessoas e controles reais nas etapas autorizadas. |
+| 3 · Esboços | [f170730](https://github.com/Appmite/componentes/tree/f1707302b759e7e300fe393b03546d7b440c0b63/docs/prototipos/conjunto) fornece os desenhos editáveis em SVG. Os 25 IDs candidatos do levantamento inicial e os outros 155 têm grupos próprios nos quatro contextos. | A autoria de texto, símbolo compartilhado e geometria dentro da prancha não comprova transferência integral entre ferramentas ou autores. |
+| 4 · Conferência | [1eae22a](https://github.com/Appmite/componentes/blob/1eae22aae1673013bdb59c14595a1b88ac2d8459/docs/prototipos/conjunto/README.md) reúne [caderno de revisão](https://github.com/Appmite/componentes/blob/1eae22aae1673013bdb59c14595a1b88ac2d8459/docs/prototipos/conjunto/Conjunto.pdf) e [localizador](https://github.com/Appmite/componentes/blob/1eae22aae1673013bdb59c14595a1b88ac2d8459/docs/prototipos/conjunto/INDICE.md). Verificados 720 vínculos, 60 SVGs, 308 destinos entre pranchas, 61 páginas e 428 links internos do PDF. | Decisão de produto pendente. G5 exige revisão do conjunto integral antes do detalhe por ID. |
+
+Revisão submetida à leitura do titular em 31/12/2026, sem aprovação presumida. Identificador SHA-256 do caderno `2D2D7C80E8CE4AB92410AF4D319262D803F38CF22F3DF231EB6B82F369C9DE36`. Comparar em especial os recortes 15 com as tarefas 03–05, a distinção entre pressão e seleção, a leitura de dados e a recuperação de falhas. Registrar aceitação ou recusa com responsável, revisão, escopo, data e observações. A conferência estrutural não substitui revisão humana ou ensaio de acesso. Não iniciar a etapa 6 enquanto faltar a aprovação da 5.
+
+RCF-transversal ac8090c e presente registro. Appmite, boothtml, docs_site, site e cdn preservam as bases e os limites indicados na abertura. Nenhuma entrada de distribuição, serviço ou software foi alterado. As 11 issues permanecem abertas.

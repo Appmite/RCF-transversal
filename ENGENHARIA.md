@@ -51,6 +51,10 @@ Distinguir **decisão definida**, **revisão aprovada**, **comportamento verific
 - Semântica, estrutura, segurança, contrato público, dados, seleção de artefatos ou regra comum alterados reabrem arquitetura e consumidores transitivos. Alteração perceptível reabre a parte visual afetada, inclusive o conjunto quando compartilhada. Regressão medida retorna à construção e, se exigir outro contrato, às etapas 3–7. Correção puramente editorial preserva aceites apenas quando a equivalência for demonstrada.
 - Aprovação de risco residual só cobre incerteza que requer execução futura, com experimento definido e condição de interrupção. Nunca dispensa uma obrigação G1–G8. Risco plausível de perda de dados, barreira de acesso sem alternativa, vazamento entre regiões ou migração irreversível sem retorno impede liberação. A primeira prova negativa prevalece sobre expectativa ou soma de casos positivos.
 
+## Situação da revisão 11
+
+A [revisão 11](IMPACTO.md#resultado-da-revisão-11) registra as decisões por ID da etapa 4 e coloca os esboços da etapa 5 em revisão de conjunto. Consultar os desenhos e os limites de autoria no [caderno do titular](https://github.com/Appmite/componentes/blob/dev/docs/prototipos/conjunto/README.md). Antes de passar à etapa 6, conferir transferência de autoria, consistência e acesso, corrigir divergências e registrar a aprovação explícita do conjunto. Permanecem as provas empíricas e os critérios das etapas posteriores.
+
 ## Situação da revisão 09
 
 O [inventário de decisões](CICLO-09.md) coloca o conjunto em **reconciliação das etapas 3 e 4**, com material exploratório da 5. Não se registrou aprovação de conjunto. Fichas funcionais e estudos de estilo preservam o trabalho anterior. A existência de 288 quadros e quatro desenhos ampliados não prova correspondência dos 180 IDs. A [triagem inicial de cobertura](https://github.com/Appmite/componentes/blob/dev/COBERTURA-CONJUNTO.md) aponta cenas candidatas. A próxima entrega de design é confirmar cada vínculo, completar lacunas nos quatro contextos e submeter o conjunto à revisão. Não iniciar protótipos individuais, mudança de software ou publicação com base nesta revisão.
